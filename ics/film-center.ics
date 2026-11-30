@@ -3,7 +3,33 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 SIFF (Film Center)
 X-WR-CALNAME:🎬 SIFF (Film Center)
-LAST-MODIFIED:20261129T170030Z
+LAST-MODIFIED:20261130T165613Z
+BEGIN:VEVENT
+SUMMARY:On the Road
+DTSTART:20261205T005000Z
+DTEND:20261205T024000Z
+DTSTAMP:20261205T005000Z
+UID:lZjY4PiaQ3
+DESCRIPTION:Duration: 93 mins (1h33m)\n\nA rebellious drifter hitches a ri
+ de with a lone trucker. As their intimacy deepens on the road\, ghosts of 
+ the past catch up with them at each truck stop--and danger closes in.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/on-the-road\n\nEstimated start: 17:
+ 05
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:On the Road
+DTSTART:20261205T033000Z
+DTEND:20261205T052000Z
+DTSTAMP:20261205T033000Z
+UID:NY8gMeUJUI
+DESCRIPTION:Duration: 93 mins (1h33m)\n\nA rebellious drifter hitches a ri
+ de with a lone trucker. As their intimacy deepens on the road\, ghosts of 
+ the past catch up with them at each truck stop--and danger closes in.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/on-the-road\n\nEstimated start: 19:
+ 45
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
 BEGIN:VEVENT
 SUMMARY:On the Road
 DTSTART:20261205T214500Z
@@ -41,123 +67,6 @@ DESCRIPTION:Duration: 93 mins (1h33m)\n\nA rebellious drifter hitches a ri
  the past catch up with them at each truck stop--and danger closes in.\n\nh
  ttps://www.siff.net/cinema/in-theaters/on-the-road\n\nEstimated start: 19:
  15
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:On the Road
-DTSTART:20261205T005000Z
-DTEND:20261205T024000Z
-DTSTAMP:20261205T005000Z
-UID:lZjY4PiaQ3
-DESCRIPTION:Duration: 93 mins (1h33m)\n\nA rebellious drifter hitches a ri
- de with a lone trucker. As their intimacy deepens on the road\, ghosts of 
- the past catch up with them at each truck stop--and danger closes in.\n\nh
- ttps://www.siff.net/cinema/in-theaters/on-the-road\n\nEstimated start: 17:
- 05
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:On the Road
-DTSTART:20261205T033000Z
-DTEND:20261205T052000Z
-DTSTAMP:20261205T033000Z
-UID:NY8gMeUJUI
-DESCRIPTION:Duration: 93 mins (1h33m)\n\nA rebellious drifter hitches a ri
- de with a lone trucker. As their intimacy deepens on the road\, ghosts of 
- the past catch up with them at each truck stop--and danger closes in.\n\nh
- ttps://www.siff.net/cinema/in-theaters/on-the-road\n\nEstimated start: 19:
- 45
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hen
-DTSTART:20261129T204500Z
-DTEND:20261129T224000Z
-DTSTAMP:20261129T204500Z
-UID:wQuWk49vSe
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
- rumbling Greek taverna and bears witness to a human-smuggling operation. H
- en proves motherhood looks the same across species. If you think this is a
-  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
- w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 13:00
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hen
-DTSTART:20261129T231500Z
-DTEND:20261130T011000Z
-DTSTAMP:20261129T231500Z
-UID:VDBoWNFPjJ
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
- rumbling Greek taverna and bears witness to a human-smuggling operation. H
- en proves motherhood looks the same across species. If you think this is a
-  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
- w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 15:30
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hen
-DTSTART:20261130T020000Z
-DTEND:20261130T035500Z
-DTSTAMP:20261130T020000Z
-UID:CZHSG3cmmu
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
- rumbling Greek taverna and bears witness to a human-smuggling operation. H
- en proves motherhood looks the same across species. If you think this is a
-  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
- w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 18:15
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hen
-DTSTART:20261204T010000Z
-DTEND:20261204T025500Z
-DTSTAMP:20261204T010000Z
-UID:xAkUMrR4pN
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
- rumbling Greek taverna and bears witness to a human-smuggling operation. H
- en proves motherhood looks the same across species. If you think this is a
-  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
- w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 17:15
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hen
-DTSTART:20261204T033000Z
-DTEND:20261204T052500Z
-DTSTAMP:20261204T033000Z
-UID:9BawOES7mC
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
- rumbling Greek taverna and bears witness to a human-smuggling operation. H
- en proves motherhood looks the same across species. If you think this is a
-  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
- w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 19:45
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hen
-DTSTART:20261201T010000Z
-DTEND:20261201T025500Z
-DTSTAMP:20261201T010000Z
-UID:307HkZ7PJ5
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
- rumbling Greek taverna and bears witness to a human-smuggling operation. H
- en proves motherhood looks the same across species. If you think this is a
-  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
- w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 17:15
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hen
-DTSTART:20261201T033000Z
-DTEND:20261201T052500Z
-DTSTAMP:20261201T033000Z
-UID:o6PlNV1RU9
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
- rumbling Greek taverna and bears witness to a human-smuggling operation. H
- en proves motherhood looks the same across species. If you think this is a
-  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
- w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 19:45
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
@@ -227,6 +136,32 @@ LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hen
+DTSTART:20261204T010000Z
+DTEND:20261204T025500Z
+DTSTAMP:20261204T010000Z
+UID:xAkUMrR4pN
+DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
+ rumbling Greek taverna and bears witness to a human-smuggling operation. H
+ en proves motherhood looks the same across species. If you think this is a
+  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
+ w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 17:15
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hen
+DTSTART:20261204T033000Z
+DTEND:20261204T052500Z
+DTSTAMP:20261204T033000Z
+UID:9BawOES7mC
+DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
+ rumbling Greek taverna and bears witness to a human-smuggling operation. H
+ en proves motherhood looks the same across species. If you think this is a
+  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
+ w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 19:45
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hen
 DTSTART:20261203T003000Z
 DTEND:20261203T022500Z
 DTSTAMP:20261203T003000Z
@@ -252,6 +187,32 @@ DESCRIPTION:Duration: 84 mins (1h24m)\n\nWhen a frustrated playwright/midd
   with NFFTY Program Manager Amy Williams following the film. Special youth
   pricing (24 & younger) is available.\n\nhttps://www.siff.net/cinema/in-th
  eaters/the-musical-w/-director-qanda\n\nEstimated start: 19:15
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hen
+DTSTART:20261201T010000Z
+DTEND:20261201T025500Z
+DTSTAMP:20261201T010000Z
+UID:307HkZ7PJ5
+DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
+ rumbling Greek taverna and bears witness to a human-smuggling operation. H
+ en proves motherhood looks the same across species. If you think this is a
+  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
+ w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 17:15
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hen
+DTSTART:20261201T033000Z
+DTEND:20261201T052500Z
+DTSTAMP:20261201T033000Z
+UID:o6PlNV1RU9
+DESCRIPTION:Duration: 96 mins (1h36m)\n\nA runaway hen finds refuge in a c
+ rumbling Greek taverna and bears witness to a human-smuggling operation. H
+ en proves motherhood looks the same across species. If you think this is a
+  goofy movie about a chicken\, you couldn’t be more wrong.\n\nhttps://ww
+ w.siff.net/cinema/in-theaters/hen\n\nEstimated start: 19:45
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
