@@ -3,7 +3,35 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 SIFF (Downtown)
 X-WR-CALNAME:🎬 SIFF (Downtown)
-LAST-MODIFIED:20261130T165613Z
+LAST-MODIFIED:20261201T163518Z
+BEGIN:VEVENT
+SUMMARY:Elsinore
+DTSTART:20261203T000000Z
+DTEND:20261203T021000Z
+DTSTAMP:20261203T000000Z
+UID:gxniGD9PWb
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elsinore
+DTSTART:20261203T030000Z
+DTEND:20261203T051000Z
+DTSTAMP:20261203T030000Z
+UID:NrP72Zts8C
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 19:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elsinore
 DTSTART:20261208T000000Z
@@ -34,6 +62,48 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elsinore
+DTSTART:20261209T000000Z
+DTEND:20261209T021000Z
+DTSTAMP:20261209T000000Z
+UID:CKx28HmDyZ
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elsinore
+DTSTART:20261209T030000Z
+DTEND:20261209T051000Z
+DTSTAMP:20261209T030000Z
+UID:2kb4tSSVcN
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 19:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elsinore
+DTSTART:20261203T233000Z
+DTEND:20261204T014000Z
+DTSTAMP:20261203T233000Z
+UID:buifWYOqWP
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 15:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elsinore
 DTSTART:20261205T000000Z
 DTEND:20261205T021000Z
 DTSTAMP:20261205T000000Z
@@ -52,34 +122,6 @@ DTSTART:20261205T030000Z
 DTEND:20261205T051000Z
 DTSTAMP:20261205T030000Z
 UID:Ca5077NcSf
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 19:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261210T000000Z
-DTEND:20261210T021000Z
-DTSTAMP:20261210T000000Z
-UID:QXhOce48rA
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261210T030000Z
-DTEND:20261210T051000Z
-DTSTAMP:20261210T030000Z
-UID:rkoOI82CDf
 DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
  tional true story of Ian Charleson\, a gifted actor whose greatest challen
  ge becomes his greatest triumph. Facing his own mortality with unflinching
@@ -118,10 +160,24 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elsinore
-DTSTART:20261206T030000Z
-DTEND:20261206T051000Z
-DTSTAMP:20261206T030000Z
-UID:Q5hmOf6BFd
+DTSTART:20261202T000000Z
+DTEND:20261202T021000Z
+DTSTAMP:20261202T000000Z
+UID:8shPsGbPP1
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elsinore
+DTSTART:20261202T030000Z
+DTEND:20261202T051000Z
+DTSTAMP:20261202T030000Z
+UID:oHteHac7fv
 DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
  tional true story of Ian Charleson\, a gifted actor whose greatest challen
  ge becomes his greatest triumph. Facing his own mortality with unflinching
@@ -174,24 +230,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elsinore
-DTSTART:20261202T000000Z
-DTEND:20261202T021000Z
-DTSTAMP:20261202T000000Z
-UID:8shPsGbPP1
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261202T030000Z
-DTEND:20261202T051000Z
-DTSTAMP:20261202T030000Z
-UID:oHteHac7fv
+DTSTART:20261206T030000Z
+DTEND:20261206T051000Z
+DTSTAMP:20261206T030000Z
+UID:Q5hmOf6BFd
 DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
  tional true story of Ian Charleson\, a gifted actor whose greatest challen
  ge becomes his greatest triumph. Facing his own mortality with unflinching
@@ -202,24 +244,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elsinore
-DTSTART:20261203T233000Z
-DTEND:20261204T014000Z
-DTSTAMP:20261203T233000Z
-UID:buifWYOqWP
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 15:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261203T000000Z
-DTEND:20261203T021000Z
-DTSTAMP:20261203T000000Z
-UID:gxniGD9PWb
+DTSTART:20261210T000000Z
+DTEND:20261210T021000Z
+DTSTAMP:20261210T000000Z
+UID:QXhOce48rA
 DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
  tional true story of Ian Charleson\, a gifted actor whose greatest challen
  ge becomes his greatest triumph. Facing his own mortality with unflinching
@@ -230,66 +258,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elsinore
-DTSTART:20261203T030000Z
-DTEND:20261203T051000Z
-DTSTAMP:20261203T030000Z
-UID:NrP72Zts8C
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 19:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261209T000000Z
-DTEND:20261209T021000Z
-DTSTAMP:20261209T000000Z
-UID:CKx28HmDyZ
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261209T030000Z
-DTEND:20261209T051000Z
-DTSTAMP:20261209T030000Z
-UID:2kb4tSSVcN
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 19:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261201T000000Z
-DTEND:20261201T021000Z
-DTSTAMP:20261201T000000Z
-UID:qT2bn4bPj8
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261201T030000Z
-DTEND:20261201T051000Z
-DTSTAMP:20261201T030000Z
-UID:jcqE80MdFq
+DTSTART:20261210T030000Z
+DTEND:20261210T051000Z
+DTSTAMP:20261210T030000Z
+UID:rkoOI82CDf
 DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
  tional true story of Ian Charleson\, a gifted actor whose greatest challen
  ge becomes his greatest triumph. Facing his own mortality with unflinching
@@ -340,16 +312,99 @@ DESCRIPTION:Duration: 175 mins (2h55m)\n\nThe Godfather Trilogy A chillin
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Singin’ In the Rain (1952)
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+DTSTAMP:20261213T190000Z
+UID:Kg6YB4Gxet
+DESCRIPTION:Duration: 103 mins (1h43m)\n\nCommunity Screenings  Holiday F
+ avorites Hollywood’s troubled transition from silent to talking pictures
+  at the end of the 1920s provided the inspiration for perhaps the greatest
+  of movie musicals\, starring Gene Kelly\, Debbie Reynolds\, and Donald O
+ ’Connor.\n\nhttps://www.siff.net/programs-and-events/community-screening
+ s/singin-in-the-rain-cs\n\nEstimated start: 11:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Godfather (1972)
+DTSTART:20261213T220000Z
+DTEND:20261214T011000Z
+DTSTAMP:20261213T220000Z
+UID:cUakVwC6Kb
+DESCRIPTION:Duration: 175 mins (2h55m)\n\nThe Godfather Trilogy A chillin
+ g portrait of the Corleone family's rise and near fall from power in Ameri
+ ca along with balancing the story of the Sicilian clan's ugly crime busine
+ ss in which they are engaged.\n\nhttps://www.siff.net/programs-and-events/
+ the-godfather-trilogy/the-godfather\n\nEstimated start: 14:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Godfather Part II (1974)
-DTSTART:20261215T020000Z
-DTEND:20261215T053500Z
-DTSTAMP:20261215T020000Z
-UID:nbylSVDn9j
+DTSTART:20261214T020000Z
+DTEND:20261214T053500Z
+DTSTAMP:20261214T020000Z
+UID:P3rOIIowFD
 DESCRIPTION:Duration: 200 mins (3h20m)\n\nThe Godfather TrilogyThe continu
  ing saga of a young Vito Corleone growing up in Sicily and in New York dur
  ing the 1910s and then following Michael Corleone in the 1950s as he tries
   to expand the family business.\n\nhttps://www.siff.net/programs-and-event
  s/the-godfather-trilogy/the-godfather-part-ii\n\nEstimated start: 18:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Godfather (1972)
+DTSTART:20261212T190000Z
+DTEND:20261212T221000Z
+DTSTAMP:20261212T190000Z
+UID:7fRCVhgkIR
+DESCRIPTION:Duration: 175 mins (2h55m)\n\nThe Godfather Trilogy A chillin
+ g portrait of the Corleone family's rise and near fall from power in Ameri
+ ca along with balancing the story of the Sicilian clan's ugly crime busine
+ ss in which they are engaged.\n\nhttps://www.siff.net/programs-and-events/
+ the-godfather-trilogy/the-godfather\n\nEstimated start: 11:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Godfather Part II (1974)
+DTSTART:20261212T230000Z
+DTEND:20261213T023500Z
+DTSTAMP:20261212T230000Z
+UID:KVfgmfXTX6
+DESCRIPTION:Duration: 200 mins (3h20m)\n\nThe Godfather TrilogyThe continu
+ ing saga of a young Vito Corleone growing up in Sicily and in New York dur
+ ing the 1910s and then following Michael Corleone in the 1950s as he tries
+  to expand the family business.\n\nhttps://www.siff.net/programs-and-event
+ s/the-godfather-trilogy/the-godfather-part-ii\n\nEstimated start: 15:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Godfather Coda: The Death of Michael Corleone (1990)
+DTSTART:20261213T033000Z
+DTEND:20261213T062500Z
+DTSTAMP:20261213T033000Z
+UID:fY5t9ouHYq
+DESCRIPTION:Duration: 158 mins (2h38m)\n\nThe Godfather Trilogy Director/
+ screenwriter Francis Ford Coppola's definitive new edit and restoration of
+  The Godfather Part III\, with remastered picture and sound. Michael Corle
+ one (Al Pacino) seeks to free his family from crime and find a suitable su
+ ccessor to his empire.\n\nhttps://www.siff.net/programs-and-events/the-god
+ father-trilogy/the-godfather-coda-the-death-of-michael-corleone\n\nEstimat
+ ed start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Godfather Coda: The Death of Michael Corleone (1990)
+DTSTART:20261216T020000Z
+DTEND:20261216T045500Z
+DTSTAMP:20261216T020000Z
+UID:Nw2KlSujJ2
+DESCRIPTION:Duration: 158 mins (2h38m)\n\nThe Godfather Trilogy Director/
+ screenwriter Francis Ford Coppola's definitive new edit and restoration of
+  The Godfather Part III\, with remastered picture and sound. Michael Corle
+ one (Al Pacino) seeks to free his family from crime and find a suitable su
+ ccessor to his empire.\n\nhttps://www.siff.net/programs-and-events/the-god
+ father-trilogy/the-godfather-coda-the-death-of-michael-corleone\n\nEstimat
+ ed start: 18:15
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
@@ -421,46 +476,6 @@ DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Singin’ In the Rain (1952)
-DTSTART:20261213T190000Z
-DTEND:20261213T210000Z
-DTSTAMP:20261213T190000Z
-UID:Kg6YB4Gxet
-DESCRIPTION:Duration: 103 mins (1h43m)\n\nCommunity Screenings  Holiday F
- avorites Hollywood’s troubled transition from silent to talking pictures
-  at the end of the 1920s provided the inspiration for perhaps the greatest
-  of movie musicals\, starring Gene Kelly\, Debbie Reynolds\, and Donald O
- ’Connor.\n\nhttps://www.siff.net/programs-and-events/community-screening
- s/singin-in-the-rain-cs\n\nEstimated start: 11:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Godfather (1972)
-DTSTART:20261213T220000Z
-DTEND:20261214T011000Z
-DTSTAMP:20261213T220000Z
-UID:cUakVwC6Kb
-DESCRIPTION:Duration: 175 mins (2h55m)\n\nThe Godfather Trilogy A chillin
- g portrait of the Corleone family's rise and near fall from power in Ameri
- ca along with balancing the story of the Sicilian clan's ugly crime busine
- ss in which they are engaged.\n\nhttps://www.siff.net/programs-and-events/
- the-godfather-trilogy/the-godfather\n\nEstimated start: 14:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Godfather Part II (1974)
-DTSTART:20261214T020000Z
-DTEND:20261214T053500Z
-DTSTAMP:20261214T020000Z
-UID:P3rOIIowFD
-DESCRIPTION:Duration: 200 mins (3h20m)\n\nThe Godfather TrilogyThe continu
- ing saga of a young Vito Corleone growing up in Sicily and in New York dur
- ing the 1910s and then following Michael Corleone in the 1950s as he tries
-  to expand the family business.\n\nhttps://www.siff.net/programs-and-event
- s/the-godfather-trilogy/the-godfather-part-ii\n\nEstimated start: 18:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dune: Part Three
 DTSTART:20261219T200000Z
 DTEND:20261219T224500Z
@@ -509,62 +524,6 @@ DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  heart of its unfolding mystery. As enemies close in\, Paul must confront t
  he true cost of power and the fate of those he loves the most.\n\nhttps://
  www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Godfather Coda: The Death of Michael Corleone (1990)
-DTSTART:20261216T020000Z
-DTEND:20261216T045500Z
-DTSTAMP:20261216T020000Z
-UID:Nw2KlSujJ2
-DESCRIPTION:Duration: 158 mins (2h38m)\n\nThe Godfather Trilogy Director/
- screenwriter Francis Ford Coppola's definitive new edit and restoration of
-  The Godfather Part III\, with remastered picture and sound. Michael Corle
- one (Al Pacino) seeks to free his family from crime and find a suitable su
- ccessor to his empire.\n\nhttps://www.siff.net/programs-and-events/the-god
- father-trilogy/the-godfather-coda-the-death-of-michael-corleone\n\nEstimat
- ed start: 18:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Godfather (1972)
-DTSTART:20261212T190000Z
-DTEND:20261212T221000Z
-DTSTAMP:20261212T190000Z
-UID:7fRCVhgkIR
-DESCRIPTION:Duration: 175 mins (2h55m)\n\nThe Godfather Trilogy A chillin
- g portrait of the Corleone family's rise and near fall from power in Ameri
- ca along with balancing the story of the Sicilian clan's ugly crime busine
- ss in which they are engaged.\n\nhttps://www.siff.net/programs-and-events/
- the-godfather-trilogy/the-godfather\n\nEstimated start: 11:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Godfather Part II (1974)
-DTSTART:20261212T230000Z
-DTEND:20261213T023500Z
-DTSTAMP:20261212T230000Z
-UID:KVfgmfXTX6
-DESCRIPTION:Duration: 200 mins (3h20m)\n\nThe Godfather TrilogyThe continu
- ing saga of a young Vito Corleone growing up in Sicily and in New York dur
- ing the 1910s and then following Michael Corleone in the 1950s as he tries
-  to expand the family business.\n\nhttps://www.siff.net/programs-and-event
- s/the-godfather-trilogy/the-godfather-part-ii\n\nEstimated start: 15:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Godfather Coda: The Death of Michael Corleone (1990)
-DTSTART:20261213T033000Z
-DTEND:20261213T062500Z
-DTSTAMP:20261213T033000Z
-UID:fY5t9ouHYq
-DESCRIPTION:Duration: 158 mins (2h38m)\n\nThe Godfather Trilogy Director/
- screenwriter Francis Ford Coppola's definitive new edit and restoration of
-  The Godfather Part III\, with remastered picture and sound. Michael Corle
- one (Al Pacino) seeks to free his family from crime and find a suitable su
- ccessor to his empire.\n\nhttps://www.siff.net/programs-and-events/the-god
- father-trilogy/the-godfather-coda-the-death-of-michael-corleone\n\nEstimat
- ed start: 19:45
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
@@ -650,6 +609,19 @@ DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  heart of its unfolding mystery. As enemies close in\, Paul must confront t
  he true cost of power and the fate of those he loves the most.\n\nhttps://
  www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Godfather Part II (1974)
+DTSTART:20261215T020000Z
+DTEND:20261215T053500Z
+DTSTAMP:20261215T020000Z
+UID:nbylSVDn9j
+DESCRIPTION:Duration: 200 mins (3h20m)\n\nThe Godfather TrilogyThe continu
+ ing saga of a young Vito Corleone growing up in Sicily and in New York dur
+ ing the 1910s and then following Michael Corleone in the 1950s as he tries
+  to expand the family business.\n\nhttps://www.siff.net/programs-and-event
+ s/the-godfather-trilogy/the-godfather-part-ii\n\nEstimated start: 18:15
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
@@ -756,10 +728,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20261227T200000Z
-DTEND:20261227T224500Z
-DTSTAMP:20261227T200000Z
-UID:QPkLj03HFR
+DTSTART:20261225T200000Z
+DTEND:20261225T224500Z
+DTSTAMP:20261225T200000Z
+UID:RFQVaufcIQ
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -773,10 +745,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20261227T234500Z
-DTEND:20261228T023000Z
-DTSTAMP:20261227T234500Z
-UID:iMD3HbFX0K
+DTSTART:20261225T234500Z
+DTEND:20261226T023000Z
+DTSTAMP:20261225T234500Z
+UID:JD2v2Bj0q5
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -790,10 +762,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20261228T033000Z
-DTEND:20261228T061500Z
-DTSTAMP:20261228T033000Z
-UID:IWBvCRkoiv
+DTSTART:20261226T033000Z
+DTEND:20261226T061500Z
+DTSTAMP:20261226T033000Z
+UID:0A5DZ9CRIb
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -858,91 +830,6 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20261228T234500Z
-DTEND:20261229T023000Z
-DTSTAMP:20261228T234500Z
-UID:8F9b4Us4D5
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:00
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261229T033000Z
-DTEND:20261229T061500Z
-DTSTAMP:20261229T033000Z
-UID:GPFmWkpTt0
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261225T200000Z
-DTEND:20261225T224500Z
-DTSTAMP:20261225T200000Z
-UID:RFQVaufcIQ
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 12:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261225T234500Z
-DTEND:20261226T023000Z
-DTSTAMP:20261225T234500Z
-UID:JD2v2Bj0q5
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:00
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261226T033000Z
-DTEND:20261226T061500Z
-DTSTAMP:20261226T033000Z
-UID:0A5DZ9CRIb
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
 DTSTART:20261229T234500Z
 DTEND:20261230T023000Z
 DTSTAMP:20261229T234500Z
@@ -964,6 +851,125 @@ DTSTART:20261230T033000Z
 DTEND:20261230T061500Z
 DTSTAMP:20261230T033000Z
 UID:r3nSdQabPU
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261227T200000Z
+DTEND:20261227T224500Z
+DTSTAMP:20261227T200000Z
+UID:QPkLj03HFR
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 12:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261227T234500Z
+DTEND:20261228T023000Z
+DTSTAMP:20261227T234500Z
+UID:iMD3HbFX0K
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:00
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261228T033000Z
+DTEND:20261228T061500Z
+DTSTAMP:20261228T033000Z
+UID:IWBvCRkoiv
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261230T234500Z
+DTEND:20261231T023000Z
+DTSTAMP:20261230T234500Z
+UID:BSvbRr0uln
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:00
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261231T033000Z
+DTEND:20261231T061500Z
+DTSTAMP:20261231T033000Z
+UID:VqT2j4wwpp
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261228T234500Z
+DTEND:20261229T023000Z
+DTSTAMP:20261228T234500Z
+UID:8F9b4Us4D5
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:00
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261229T033000Z
+DTEND:20261229T061500Z
+DTSTAMP:20261229T033000Z
+UID:GPFmWkpTt0
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -1007,40 +1013,6 @@ DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  heart of its unfolding mystery. As enemies close in\, Paul must confront t
  he true cost of power and the fate of those he loves the most.\n\nhttps://
  www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261230T234500Z
-DTEND:20261231T023000Z
-DTSTAMP:20261230T234500Z
-UID:BSvbRr0uln
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:00
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261231T033000Z
-DTEND:20261231T061500Z
-DTSTAMP:20261231T033000Z
-UID:VqT2j4wwpp
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 END:VCALENDAR
