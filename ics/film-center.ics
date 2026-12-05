@@ -3,22 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 SIFF (Film Center)
 X-WR-CALNAME:🎬 SIFF (Film Center)
-LAST-MODIFIED:20261204T151820Z
-BEGIN:VEVENT
-SUMMARY:Jawbreaker: A Film About Anti Cimex
-DTSTART:20261214T031500Z
-DTEND:20261214T055500Z
-DTSTAMP:20261214T031500Z
-UID:Zuls6bhO6r
-DESCRIPTION:Duration: 145 mins (2h25m)\n\nPresented by Exploited Partisan
- s. Jawbreaker depicts Anti Cimex – the band that shaped Scandinavian ha
- rdcore punk and became one of Sweden's most influential musical exports.T
- hrough archive material\, international perspectives\, and a dreamy\, hum
- orous tone\, directors Tomas Haglund and Oskar Sjödin paint a portrait o
- f a musical legacy that still packs a punch.\n\nhttps://www.siff.net/cinem
- a/in-theaters/jawbreaker-a-film-about-anti-cimex\n\nEstimated start: 19:30
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
+LAST-MODIFIED:20261205T165553Z
 BEGIN:VEVENT
 SUMMARY:On the Road
 DTSTART:20261206T214500Z
@@ -59,6 +44,21 @@ DESCRIPTION:Duration: 93 mins (1h33m)\n\nA rebellious drifter hitches a ri
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Jawbreaker: A Film About Anti Cimex
+DTSTART:20261214T031500Z
+DTEND:20261214T055500Z
+DTSTAMP:20261214T031500Z
+UID:Zuls6bhO6r
+DESCRIPTION:Duration: 145 mins (2h25m)\n\nPresented by Exploited Partisan
+ s. Jawbreaker depicts Anti Cimex – the band that shaped Scandinavian ha
+ rdcore punk and became one of Sweden's most influential musical exports.T
+ hrough archive material\, international perspectives\, and a dreamy\, hum
+ orous tone\, directors Tomas Haglund and Oskar Sjödin paint a portrait o
+ f a musical legacy that still packs a punch.\n\nhttps://www.siff.net/cinem
+ a/in-theaters/jawbreaker-a-film-about-anti-cimex\n\nEstimated start: 19:30
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:On the Road
 DTSTART:20261205T214500Z
 DTEND:20261205T233500Z
@@ -95,32 +95,6 @@ DESCRIPTION:Duration: 93 mins (1h33m)\n\nA rebellious drifter hitches a ri
  the past catch up with them at each truck stop--and danger closes in.\n\nh
  ttps://www.siff.net/cinema/in-theaters/on-the-road\n\nEstimated start: 19:
  15
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:On the Road
-DTSTART:20261205T005000Z
-DTEND:20261205T024000Z
-DTSTAMP:20261205T005000Z
-UID:lZjY4PiaQ3
-DESCRIPTION:Duration: 93 mins (1h33m)\n\nA rebellious drifter hitches a ri
- de with a lone trucker. As their intimacy deepens on the road\, ghosts of 
- the past catch up with them at each truck stop--and danger closes in.\n\nh
- ttps://www.siff.net/cinema/in-theaters/on-the-road\n\nEstimated start: 17:
- 05
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:On the Road
-DTSTART:20261205T033000Z
-DTEND:20261205T052000Z
-DTSTAMP:20261205T033000Z
-UID:NY8gMeUJUI
-DESCRIPTION:Duration: 93 mins (1h33m)\n\nA rebellious drifter hitches a ri
- de with a lone trucker. As their intimacy deepens on the road\, ghosts of 
- the past catch up with them at each truck stop--and danger closes in.\n\nh
- ttps://www.siff.net/cinema/in-theaters/on-the-road\n\nEstimated start: 19:
- 45
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 END:VCALENDAR
