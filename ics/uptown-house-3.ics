@@ -3,13 +3,82 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 SIFF (Uptown House 3)
 X-WR-CALNAME:🎬 SIFF (Uptown House 3)
-LAST-MODIFIED:20261210T185630Z
+LAST-MODIFIED:20261211T163919Z
 BEGIN:VEVENT
 SUMMARY:Minotaur
-DTSTART:20261215T001500Z
-DTEND:20261215T025500Z
-DTSTAMP:20261215T001500Z
-UID:pf7d7AG9bI
+DTSTART:20261218T000000Z
+DTEND:20261218T024000Z
+DTSTAMP:20261218T000000Z
+UID:QNitMpu7JH
+DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
+ ve Gleb finds himself under siege on all fronts: haunted by suspicions tha
+ t his wife is unfaithful and facing a demand to draft a quota of employees
+  for war. Though desperate to keep his hands clean\, his struggle to reass
+ ert control accelerates toward violence.\n\nhttps://www.siff.net/cinema/in
+ -theaters/minotaur\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Behemoth!
+DTSTART:20261218T033000Z
+DTEND:20261218T055500Z
+DTSTAMP:20261218T033000Z
+UID:twO8UMvTD5
+DESCRIPTION:Duration: 127 mins (2h07m)\n\nA gifted cellist\, Alex Serian (
+ Pedro Pascal)\, returns home to Los Angeles after 20 years on the road. Mu
+ sic\, which has been the constant\, all-consuming river of his life\, begi
+ ns to carry Alex on an adventure that will change him forever.\n\nhttps://
+ www.siff.net/cinema/in-theaters/behemoth\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elsinore
+DTSTART:20261220T210000Z
+DTEND:20261220T231000Z
+DTSTAMP:20261220T210000Z
+UID:ul7PL1VXXn
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 13:15
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elsinore
+DTSTART:20261221T001000Z
+DTEND:20261221T022000Z
+DTSTAMP:20261221T001000Z
+UID:SToXV18WBG
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:25
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Minotaur
+DTSTART:20261221T031500Z
+DTEND:20261221T055500Z
+DTSTAMP:20261221T031500Z
+UID:8lNevxVyvQ
+DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
+ ve Gleb finds himself under siege on all fronts: haunted by suspicions tha
+ t his wife is unfaithful and facing a demand to draft a quota of employees
+  for war. Though desperate to keep his hands clean\, his struggle to reass
+ ert control accelerates toward violence.\n\nhttps://www.siff.net/cinema/in
+ -theaters/minotaur\n\nEstimated start: 19:30
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Minotaur
+DTSTART:20261219T001500Z
+DTEND:20261219T025500Z
+DTSTAMP:20261219T001500Z
+UID:ZVSsBt8E72
 DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
  ve Gleb finds himself under siege on all fronts: haunted by suspicions tha
  t his wife is unfaithful and facing a demand to draft a quota of employees
@@ -20,16 +89,42 @@ LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elsinore
-DTSTART:20261215T033000Z
-DTEND:20261215T054000Z
-DTSTAMP:20261215T033000Z
-UID:T9bBOM6dqY
+DTSTART:20261219T033000Z
+DTEND:20261219T054000Z
+DTSTAMP:20261219T033000Z
+UID:WYCWN6CYFZ
 DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
  tional true story of Ian Charleson\, a gifted actor whose greatest challen
  ge becomes his greatest triumph. Facing his own mortality with unflinching
   honesty\, wit\, and grace\, Charleson delivers a courageous performance t
  hat becomes a source of healing and inspiration for those around him.\n\nh
  ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Club Kid
+DTSTART:20261216T000000Z
+DTEND:20261216T022000Z
+DTSTAMP:20261216T000000Z
+UID:0kSyybPwV5
+DESCRIPTION:Duration: 121 mins (2h01m)\n\nA hard-partying New York City cl
+ ub promoter sees his whirlwind lifestyle upended by the arrival of the 10-
+ year-old son he never knew he had.\n\nhttps://www.siff.net/cinema/in-theat
+ ers/club-kid\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Minotaur
+DTSTART:20261216T030000Z
+DTEND:20261216T054000Z
+DTSTAMP:20261216T030000Z
+UID:jRlkS1VuG4
+DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
+ ve Gleb finds himself under siege on all fronts: haunted by suspicions tha
+ t his wife is unfaithful and facing a demand to draft a quota of employees
+  for war. Though desperate to keep his hands clean\, his struggle to reass
+ ert control accelerates toward violence.\n\nhttps://www.siff.net/cinema/in
+ -theaters/minotaur\n\nEstimated start: 19:15
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
@@ -75,80 +170,31 @@ DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART:20261211T003000Z
-DTEND:20261211T025000Z
-DTSTAMP:20261211T003000Z
-UID:I4ZI3hyKN9
-DESCRIPTION:Duration: 121 mins (2h01m)\n\nA hard-partying New York City cl
- ub promoter sees his whirlwind lifestyle upended by the arrival of the 10-
- year-old son he never knew he had.\n\nhttps://www.siff.net/cinema/in-theat
- ers/club-kid\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART:20261211T033000Z
-DTEND:20261211T055000Z
-DTSTAMP:20261211T033000Z
-UID:9Ilk6vK5aE
-DESCRIPTION:Duration: 121 mins (2h01m)\n\nA hard-partying New York City cl
- ub promoter sees his whirlwind lifestyle upended by the arrival of the 10-
- year-old son he never knew he had.\n\nhttps://www.siff.net/cinema/in-theat
- ers/club-kid\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART:20261216T000000Z
-DTEND:20261216T022000Z
-DTSTAMP:20261216T000000Z
-UID:0kSyybPwV5
-DESCRIPTION:Duration: 121 mins (2h01m)\n\nA hard-partying New York City cl
- ub promoter sees his whirlwind lifestyle upended by the arrival of the 10-
- year-old son he never knew he had.\n\nhttps://www.siff.net/cinema/in-theat
- ers/club-kid\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Minotaur
-DTSTART:20261216T030000Z
-DTEND:20261216T054000Z
-DTSTAMP:20261216T030000Z
-UID:jRlkS1VuG4
+DTSTART:20261215T001500Z
+DTEND:20261215T025500Z
+DTSTAMP:20261215T001500Z
+UID:pf7d7AG9bI
 DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
  ve Gleb finds himself under siege on all fronts: haunted by suspicions tha
  t his wife is unfaithful and facing a demand to draft a quota of employees
   for war. Though desperate to keep his hands clean\, his struggle to reass
  ert control accelerates toward violence.\n\nhttps://www.siff.net/cinema/in
- -theaters/minotaur\n\nEstimated start: 19:15
+ -theaters/minotaur\n\nEstimated start: 16:30
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Minotaur
-DTSTART:20261218T000000Z
-DTEND:20261218T024000Z
-DTSTAMP:20261218T000000Z
-UID:QNitMpu7JH
-DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
- ve Gleb finds himself under siege on all fronts: haunted by suspicions tha
- t his wife is unfaithful and facing a demand to draft a quota of employees
-  for war. Though desperate to keep his hands clean\, his struggle to reass
- ert control accelerates toward violence.\n\nhttps://www.siff.net/cinema/in
- -theaters/minotaur\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Behemoth!
-DTSTART:20261218T033000Z
-DTEND:20261218T055500Z
-DTSTAMP:20261218T033000Z
-UID:twO8UMvTD5
-DESCRIPTION:Duration: 127 mins (2h07m)\n\nA gifted cellist\, Alex Serian (
- Pedro Pascal)\, returns home to Los Angeles after 20 years on the road. Mu
- sic\, which has been the constant\, all-consuming river of his life\, begi
- ns to carry Alex on an adventure that will change him forever.\n\nhttps://
- www.siff.net/cinema/in-theaters/behemoth\n\nEstimated start: 19:45
+SUMMARY:Elsinore
+DTSTART:20261215T033000Z
+DTEND:20261215T054000Z
+DTSTAMP:20261215T033000Z
+UID:T9bBOM6dqY
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 19:45
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
@@ -175,34 +221,6 @@ DESCRIPTION:Duration: 121 mins (2h01m)\n\nA hard-partying New York City cl
  ub promoter sees his whirlwind lifestyle upended by the arrival of the 10-
  year-old son he never knew he had.\n\nhttps://www.siff.net/cinema/in-theat
  ers/club-kid\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Minotaur
-DTSTART:20261219T001500Z
-DTEND:20261219T025500Z
-DTSTAMP:20261219T001500Z
-UID:ZVSsBt8E72
-DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
- ve Gleb finds himself under siege on all fronts: haunted by suspicions tha
- t his wife is unfaithful and facing a demand to draft a quota of employees
-  for war. Though desperate to keep his hands clean\, his struggle to reass
- ert control accelerates toward violence.\n\nhttps://www.siff.net/cinema/in
- -theaters/minotaur\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261219T033000Z
-DTEND:20261219T054000Z
-DTSTAMP:20261219T033000Z
-UID:WYCWN6CYFZ
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 19:45
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
@@ -314,190 +332,6 @@ DESCRIPTION:Duration: 121 mins (2h01m)\n\nA hard-partying New York City cl
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Behemoth!
-DTSTART:20261225T003000Z
-DTEND:20261225T025500Z
-DTSTAMP:20261225T003000Z
-UID:J8JhvtJOt3
-DESCRIPTION:Duration: 127 mins (2h07m)\n\nA gifted cellist\, Alex Serian (
- Pedro Pascal)\, returns home to Los Angeles after 20 years on the road. Mu
- sic\, which has been the constant\, all-consuming river of his life\, begi
- ns to carry Alex on an adventure that will change him forever.\n\nhttps://
- www.siff.net/cinema/in-theaters/behemoth\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261224T213000Z
-DTEND:20261224T234000Z
-DTSTAMP:20261224T213000Z
-UID:u5UhgxUP00
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 13:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20261225T235000Z
-DTEND:20261226T015000Z
-DTSTAMP:20261225T235000Z
-UID:lE02LjwXOA
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.Sneak preview screening this Sa
- turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
- \n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261225T204500Z
-DTEND:20261225T230000Z
-DTSTAMP:20261225T204500Z
-UID:969kaCgPD9
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20261226T024500Z
-DTEND:20261226T061500Z
-DTSTAMP:20261226T024500Z
-UID:8Fx4YL6uR6
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 19:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261222T003000Z
-DTEND:20261222T024000Z
-DTSTAMP:20261222T003000Z
-UID:jJhBt6BC8V
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Minotaur
-DTSTART:20261222T033000Z
-DTEND:20261222T061000Z
-DTSTAMP:20261222T033000Z
-UID:uLloVVyAnf
-DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
- ve Gleb finds himself under siege on all fronts: haunted by suspicions tha
- t his wife is unfaithful and facing a demand to draft a quota of employees
-  for war. Though desperate to keep his hands clean\, his struggle to reass
- ert control accelerates toward violence.\n\nhttps://www.siff.net/cinema/in
- -theaters/minotaur\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20261230T024500Z
-DTEND:20261230T061500Z
-DTSTAMP:20261230T024500Z
-UID:YDKBcWcmCL
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 19:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20261229T235000Z
-DTEND:20261230T015000Z
-DTSTAMP:20261229T235000Z
-UID:l22dlk9fS0
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.Sneak preview screening this Sa
- turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
- \n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261229T204500Z
-DTEND:20261229T230000Z
-DTSTAMP:20261229T204500Z
-UID:otehtpfiXn
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20261229T024500Z
-DTEND:20261229T061500Z
-DTSTAMP:20261229T024500Z
-UID:6I1EPFswyk
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 19:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20261228T235000Z
-DTEND:20261229T015000Z
-DTSTAMP:20261228T235000Z
-UID:0CHk5mmaqm
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.Sneak preview screening this Sa
- turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
- \n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261228T204500Z
-DTEND:20261228T230000Z
-DTSTAMP:20261228T204500Z
-UID:KWGeC464tR
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Minotaur
 DTSTART:20261223T000000Z
 DTEND:20261223T024000Z
@@ -527,44 +361,30 @@ LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elsinore
-DTSTART:20261220T210000Z
-DTEND:20261220T231000Z
-DTSTAMP:20261220T210000Z
-UID:ul7PL1VXXn
+DTSTART:20261222T003000Z
+DTEND:20261222T024000Z
+DTSTAMP:20261222T003000Z
+UID:jJhBt6BC8V
 DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
  tional true story of Ian Charleson\, a gifted actor whose greatest challen
  ge becomes his greatest triumph. Facing his own mortality with unflinching
   honesty\, wit\, and grace\, Charleson delivers a courageous performance t
  hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 13:15
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore
-DTSTART:20261221T001000Z
-DTEND:20261221T022000Z
-DTSTAMP:20261221T001000Z
-UID:SToXV18WBG
-DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
- tional true story of Ian Charleson\, a gifted actor whose greatest challen
- ge becomes his greatest triumph. Facing his own mortality with unflinching
-  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
- hat becomes a source of healing and inspiration for those around him.\n\nh
- ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:25
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 16:45
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Minotaur
-DTSTART:20261221T031500Z
-DTEND:20261221T055500Z
-DTSTAMP:20261221T031500Z
-UID:8lNevxVyvQ
+DTSTART:20261222T033000Z
+DTEND:20261222T061000Z
+DTSTAMP:20261222T033000Z
+UID:uLloVVyAnf
 DESCRIPTION:Duration: 142 mins (2h22m)\n\nRussia\, 2022. Corporate executi
  ve Gleb finds himself under siege on all fronts: haunted by suspicions tha
  t his wife is unfaithful and facing a demand to draft a quota of employees
   for war. Though desperate to keep his hands clean\, his struggle to reass
  ert control accelerates toward violence.\n\nhttps://www.siff.net/cinema/in
- -theaters/minotaur\n\nEstimated start: 19:30
+ -theaters/minotaur\n\nEstimated start: 19:45
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
@@ -602,6 +422,76 @@ DTSTART:20261227T204500Z
 DTEND:20261227T230000Z
 DTSTAMP:20261227T204500Z
 UID:LN44OVfYPN
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Behemoth!
+DTSTART:20261225T003000Z
+DTEND:20261225T025500Z
+DTSTAMP:20261225T003000Z
+UID:J8JhvtJOt3
+DESCRIPTION:Duration: 127 mins (2h07m)\n\nA gifted cellist\, Alex Serian (
+ Pedro Pascal)\, returns home to Los Angeles after 20 years on the road. Mu
+ sic\, which has been the constant\, all-consuming river of his life\, begi
+ ns to carry Alex on an adventure that will change him forever.\n\nhttps://
+ www.siff.net/cinema/in-theaters/behemoth\n\nEstimated start: 16:45
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elsinore
+DTSTART:20261224T213000Z
+DTEND:20261224T234000Z
+DTSTAMP:20261224T213000Z
+UID:u5UhgxUP00
+DESCRIPTION:Duration: 111 mins (1h51m)\n\nThe deeply emotional and inspira
+ tional true story of Ian Charleson\, a gifted actor whose greatest challen
+ ge becomes his greatest triumph. Facing his own mortality with unflinching
+  honesty\, wit\, and grace\, Charleson delivers a courageous performance t
+ hat becomes a source of healing and inspiration for those around him.\n\nh
+ ttps://www.siff.net/cinema/in-theaters/elsinore\n\nEstimated start: 13:45
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20261231T024500Z
+DTEND:20261231T061500Z
+DTSTAMP:20261231T024500Z
+UID:6A6oIsuWLj
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 19:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20261230T235000Z
+DTEND:20261231T015000Z
+DTSTAMP:20261230T235000Z
+UID:P6lQxgZOvy
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.Sneak preview screening this Sa
+ turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
+ \n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20261230T204500Z
+DTEND:20261230T230000Z
+DTSTAMP:20261230T204500Z
+UID:aZOPYneFBn
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
@@ -682,6 +572,164 @@ DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20261225T235000Z
+DTEND:20261226T015000Z
+DTSTAMP:20261225T235000Z
+UID:lE02LjwXOA
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.Sneak preview screening this Sa
+ turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
+ \n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20261225T204500Z
+DTEND:20261225T230000Z
+DTSTAMP:20261225T204500Z
+UID:969kaCgPD9
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20261226T024500Z
+DTEND:20261226T061500Z
+DTSTAMP:20261226T024500Z
+UID:8Fx4YL6uR6
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 19:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20261229T024500Z
+DTEND:20261229T061500Z
+DTSTAMP:20261229T024500Z
+UID:6I1EPFswyk
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 19:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20261228T235000Z
+DTEND:20261229T015000Z
+DTSTAMP:20261228T235000Z
+UID:0CHk5mmaqm
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.Sneak preview screening this Sa
+ turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
+ \n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20261228T204500Z
+DTEND:20261228T230000Z
+DTSTAMP:20261228T204500Z
+UID:KWGeC464tR
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20261230T024500Z
+DTEND:20261230T061500Z
+DTSTAMP:20261230T024500Z
+UID:YDKBcWcmCL
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 19:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20261229T235000Z
+DTEND:20261230T015000Z
+DTSTAMP:20261229T235000Z
+UID:l22dlk9fS0
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.Sneak preview screening this Sa
+ turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
+ \n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20261229T204500Z
+DTEND:20261229T230000Z
+DTSTAMP:20261229T204500Z
+UID:otehtpfiXn
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20261231T220000Z
+DTEND:20270101T013000Z
+DTSTAMP:20261231T220000Z
+UID:vvtXBrQr2c
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 14:15
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270101T023000Z
+DTEND:20270101T043000Z
+DTSTAMP:20270101T023000Z
+UID:QYpkFX2Ja9
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.Sneak preview screening this Sa
+ turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
+ \n\nEstimated start: 18:45
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:All of a Sudden
 DTSTART:20270103T024500Z
 DTEND:20270103T061500Z
@@ -722,35 +770,6 @@ DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
  of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
  ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
  ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20261231T220000Z
-DTEND:20270101T013000Z
-DTSTAMP:20261231T220000Z
-UID:vvtXBrQr2c
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 14:15
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270101T023000Z
-DTEND:20270101T043000Z
-DTSTAMP:20270101T023000Z
-UID:QYpkFX2Ja9
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.Sneak preview screening this Sa
- turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
- \n\nEstimated start: 18:45
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
@@ -841,78 +860,6 @@ LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:All of a Sudden
-DTSTART:20261231T024500Z
-DTEND:20261231T061500Z
-DTSTAMP:20261231T024500Z
-UID:6A6oIsuWLj
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 19:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20261230T235000Z
-DTEND:20261231T015000Z
-DTSTAMP:20261230T235000Z
-UID:P6lQxgZOvy
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.Sneak preview screening this Sa
- turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
- \n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261230T204500Z
-DTEND:20261230T230000Z
-DTSTAMP:20261230T204500Z
-UID:aZOPYneFBn
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270107T024500Z
-DTEND:20270107T061500Z
-DTSTAMP:20270107T024500Z
-UID:6ahua5cuOm
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 19:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270107T000000Z
-DTEND:20270107T020000Z
-DTSTAMP:20270107T000000Z
-UID:T8yg3CNfq4
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.Sneak preview screening this Sa
- turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
- \n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
 DTSTART:20270106T024500Z
 DTEND:20270106T061500Z
 DTSTAMP:20270106T024500Z
@@ -996,6 +943,35 @@ DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
  of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
  ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
  ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 19:55
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20270107T024500Z
+DTEND:20270107T061500Z
+DTSTAMP:20270107T024500Z
+UID:6ahua5cuOm
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 19:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270107T000000Z
+DTEND:20270107T020000Z
+DTSTAMP:20270107T000000Z
+UID:T8yg3CNfq4
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.Sneak preview screening this Sa
+ turday\, December 12.\n\nhttps://www.siff.net/cinema/in-theaters/the-debut
+ \n\nEstimated start: 16:15
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 END:VCALENDAR
