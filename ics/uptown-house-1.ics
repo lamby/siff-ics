@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 SIFF (Uptown House 1)
 X-WR-CALNAME:🎬 SIFF (Uptown House 1)
-LAST-MODIFIED:20261226T004414Z
+LAST-MODIFIED:20261226T175052Z
 BEGIN:VEVENT
 SUMMARY:All of a Sudden
-DTSTART:20261226T201500Z
-DTEND:20261226T234500Z
-DTSTAMP:20261226T201500Z
-UID:cVYh23mVNH
+DTSTART:20261229T201500Z
+DTEND:20261229T234500Z
+DTSTAMP:20261229T201500Z
+UID:vFwWpM8Qla
 DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
   a nursing home in the Paris suburbs\, defies convention by adopting the 
  ‘Humanitude’ method despite her team’s resistance. Her encounter wit
@@ -21,10 +21,10 @@ LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20261227T003500Z
-DTEND:20261227T025000Z
-DTSTAMP:20261227T003500Z
-UID:CyIHVBERkV
+DTSTART:20261230T003500Z
+DTEND:20261230T025000Z
+DTSTAMP:20261230T003500Z
+UID:VJCPbf87Km
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
@@ -35,10 +35,10 @@ LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20261227T034500Z
-DTEND:20261227T060000Z
-DTSTAMP:20261227T034500Z
-UID:ZDVHsgnp52
+DTSTART:20261230T034500Z
+DTEND:20261230T060000Z
+DTSTAMP:20261230T034500Z
+UID:qlyfxstSqf
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
@@ -91,39 +91,11 @@ DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261226T003000Z
-DTEND:20261226T024500Z
-DTSTAMP:20261226T003000Z
-UID:RdNGnyxOxM
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261226T034500Z
-DTEND:20261226T060000Z
-DTSTAMP:20261226T034500Z
-UID:3kXHULTUom
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:All of a Sudden
-DTSTART:20270103T201500Z
-DTEND:20270103T234500Z
-DTSTAMP:20270103T201500Z
-UID:FQwmCqkaYS
+DTSTART:20261226T201500Z
+DTEND:20261226T234500Z
+DTSTAMP:20261226T201500Z
+UID:cVYh23mVNH
 DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
   a nursing home in the Paris suburbs\, defies convention by adopting the 
  ‘Humanitude’ method despite her team’s resistance. Her encounter wit
@@ -135,24 +107,53 @@ LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20270104T003000Z
-DTEND:20270104T024500Z
-DTSTAMP:20270104T003000Z
-UID:6vsWX3W5IH
+DTSTART:20261227T003500Z
+DTEND:20261227T025000Z
+DTSTAMP:20261227T003500Z
+UID:CyIHVBERkV
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
  of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
  ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:50
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20270104T034500Z
-DTEND:20270104T060000Z
-DTSTAMP:20270104T034500Z
-UID:jfCSIXQrtx
+DTSTART:20261227T034500Z
+DTEND:20261227T060000Z
+DTSTAMP:20261227T034500Z
+UID:ZDVHsgnp52
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20270104T233000Z
+DTEND:20270105T030000Z
+DTSTAMP:20270104T233000Z
+UID:2p9ZVVv0Av
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 15:45
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270105T034500Z
+DTEND:20270105T060000Z
+DTSTAMP:20270105T034500Z
+UID:aN6PoZpO6I
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
@@ -234,6 +235,49 @@ LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:All of a Sudden
+DTSTART:20270103T201500Z
+DTEND:20270103T234500Z
+DTSTAMP:20270103T201500Z
+UID:FQwmCqkaYS
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 12:30
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270104T003000Z
+DTEND:20270104T024500Z
+DTSTAMP:20270104T003000Z
+UID:6vsWX3W5IH
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270104T034500Z
+DTEND:20270104T060000Z
+DTSTAMP:20270104T034500Z
+UID:jfCSIXQrtx
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
 DTSTART:20270101T201500Z
 DTEND:20270101T234500Z
 DTSTAMP:20270101T201500Z
@@ -277,6 +321,121 @@ LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:All of a Sudden
+DTSTART:20270102T201500Z
+DTEND:20270102T234500Z
+DTSTAMP:20270102T201500Z
+UID:cOcAaamZxe
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 12:30
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270103T003000Z
+DTEND:20270103T024500Z
+DTSTAMP:20270103T003000Z
+UID:QhqqrNk35f
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270103T034500Z
+DTEND:20270103T060000Z
+DTSTAMP:20270103T034500Z
+UID:SFSC0atTCX
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20261228T201500Z
+DTEND:20261228T234500Z
+DTSTAMP:20261228T201500Z
+UID:lnangFKJbr
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 12:30
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20261229T003500Z
+DTEND:20261229T025000Z
+DTSTAMP:20261229T003500Z
+UID:tRZLXr1BFi
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:50
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20261229T034500Z
+DTEND:20261229T060000Z
+DTSTAMP:20261229T034500Z
+UID:GV17JEg9WF
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20270106T233000Z
+DTEND:20270107T030000Z
+DTSTAMP:20270106T233000Z
+UID:H6F2FZAtoi
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 15:45
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270107T034500Z
+DTEND:20270107T060000Z
+DTSTAMP:20270107T034500Z
+UID:0IgSbT2klR
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
 DTSTART:20270105T233000Z
 DTEND:20270106T030000Z
 DTSTAMP:20270105T233000Z
@@ -296,35 +455,6 @@ DTSTART:20270106T034500Z
 DTEND:20270106T060000Z
 DTSTAMP:20270106T034500Z
 UID:pj2JknhW2m
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270104T233000Z
-DTEND:20270105T030000Z
-DTSTAMP:20270104T233000Z
-UID:2p9ZVVv0Av
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 15:45
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270105T034500Z
-DTEND:20270105T060000Z
-DTSTAMP:20270105T034500Z
-UID:aN6PoZpO6I
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
@@ -360,113 +490,6 @@ DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270106T233000Z
-DTEND:20270107T030000Z
-DTSTAMP:20270106T233000Z
-UID:H6F2FZAtoi
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 15:45
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270107T034500Z
-DTEND:20270107T060000Z
-DTSTAMP:20270107T034500Z
-UID:0IgSbT2klR
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Artificial
-DTSTART:20270110T204500Z
-DTEND:20270110T232000Z
-DTSTAMP:20270110T204500Z
-UID:Zq9isBXXAi
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
- a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
-  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
- rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
- ed start: 13:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Artificial
-DTSTART:20270111T030000Z
-DTEND:20270111T053500Z
-DTSTAMP:20270111T030000Z
-UID:pAdJMvQX4O
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
- a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
-  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
- rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
- ed start: 19:15
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270111T001500Z
-DTEND:20270111T021500Z
-DTSTAMP:20270111T001500Z
-UID:PgVSPpGZFU
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Artificial
-DTSTART:20270109T204500Z
-DTEND:20270109T232000Z
-DTSTAMP:20270109T204500Z
-UID:8JNt2hTXPF
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
- a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
-  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
- rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
- ed start: 13:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Artificial
-DTSTART:20270110T030000Z
-DTEND:20270110T053500Z
-DTSTAMP:20270110T030000Z
-UID:yjHbrtr23K
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
- a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
-  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
- rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
- ed start: 19:15
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270110T001500Z
-DTEND:20270110T021500Z
-DTSTAMP:20270110T001500Z
-UID:Avxne3sBU5
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Artificial
 DTSTART:20270109T030000Z
 DTEND:20270109T053500Z
@@ -485,6 +508,32 @@ DTSTART:20270109T001500Z
 DTEND:20270109T021500Z
 DTSTAMP:20270109T001500Z
 UID:8xjFFxtCTq
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Artificial
+DTSTART:20270114T030000Z
+DTEND:20270114T053500Z
+DTSTAMP:20270114T030000Z
+UID:oI7xOK8Tqn
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
+ a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
+  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
+ rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
+ ed start: 19:15
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270114T001500Z
+DTEND:20270114T021500Z
+DTSTAMP:20270114T001500Z
+UID:nQiwcM6BeF
 DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
  orld comedy\, Julianne Moore flings herself with delicious abandon into th
  e role of a middle-aged New Jersey housewife who gets a part in a local st
@@ -548,10 +597,23 @@ LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Artificial
-DTSTART:20270114T030000Z
-DTEND:20270114T053500Z
-DTSTAMP:20270114T030000Z
-UID:oI7xOK8Tqn
+DTSTART:20270109T204500Z
+DTEND:20270109T232000Z
+DTSTAMP:20270109T204500Z
+UID:8JNt2hTXPF
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
+ a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
+  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
+ rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
+ ed start: 13:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Artificial
+DTSTART:20270110T030000Z
+DTEND:20270110T053500Z
+DTSTAMP:20270110T030000Z
+UID:yjHbrtr23K
 DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
  a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
   its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
@@ -561,10 +623,49 @@ LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Debut
-DTSTART:20270114T001500Z
-DTEND:20270114T021500Z
-DTSTAMP:20270114T001500Z
-UID:nQiwcM6BeF
+DTSTART:20270110T001500Z
+DTEND:20270110T021500Z
+DTSTAMP:20270110T001500Z
+UID:Avxne3sBU5
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Artificial
+DTSTART:20270110T204500Z
+DTEND:20270110T232000Z
+DTSTAMP:20270110T204500Z
+UID:Zq9isBXXAi
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
+ a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
+  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
+ rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
+ ed start: 13:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Artificial
+DTSTART:20270111T030000Z
+DTEND:20270111T053500Z
+DTSTAMP:20270111T030000Z
+UID:pAdJMvQX4O
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
+ a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
+  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
+ rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
+ ed start: 19:15
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270111T001500Z
+DTEND:20270111T021500Z
+DTSTAMP:20270111T001500Z
+UID:PgVSPpGZFU
 DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
  orld comedy\, Julianne Moore flings herself with delicious abandon into th
  e role of a middle-aged New Jersey housewife who gets a part in a local st
@@ -599,92 +700,6 @@ DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20261229T201500Z
-DTEND:20261229T234500Z
-DTSTAMP:20261229T201500Z
-UID:vFwWpM8Qla
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 12:30
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261230T003500Z
-DTEND:20261230T025000Z
-DTSTAMP:20261230T003500Z
-UID:VJCPbf87Km
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:50
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261230T034500Z
-DTEND:20261230T060000Z
-DTSTAMP:20261230T034500Z
-UID:qlyfxstSqf
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20261228T201500Z
-DTEND:20261228T234500Z
-DTSTAMP:20261228T201500Z
-UID:lnangFKJbr
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 12:30
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261229T003500Z
-DTEND:20261229T025000Z
-DTSTAMP:20261229T003500Z
-UID:tRZLXr1BFi
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:50
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261229T034500Z
-DTEND:20261229T060000Z
-DTSTAMP:20261229T034500Z
-UID:GV17JEg9WF
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Welcome Space Brothers! (2023)
 DTSTART:20270119T030000Z
 DTEND:20270119T045500Z
@@ -698,49 +713,6 @@ DESCRIPTION:Duration: 100 mins (1h40m)\n\nWelcome Space Brothers unveils t
  AKA “Archangel Uriel.” Q&A with two Unariuns\, Celeste and Jack Appel
  \, will follow.\n\nhttps://www.siff.net/cinema/in-theaters/welcome-space-b
  rothers-w/-qanda\n\nEstimated start: 19:15
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270102T201500Z
-DTEND:20270102T234500Z
-DTSTAMP:20270102T201500Z
-UID:cOcAaamZxe
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 12:30
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270103T003000Z
-DTEND:20270103T024500Z
-DTSTAMP:20270103T003000Z
-UID:QhqqrNk35f
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270103T034500Z
-DTEND:20270103T060000Z
-DTSTAMP:20270103T034500Z
-UID:SFSC0atTCX
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT

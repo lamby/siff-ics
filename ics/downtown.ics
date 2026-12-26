@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 SIFF (Downtown)
 X-WR-CALNAME:🎬 SIFF (Downtown)
-LAST-MODIFIED:20261226T004414Z
+LAST-MODIFIED:20261226T175052Z
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20261226T200000Z
-DTEND:20261226T224500Z
-DTSTAMP:20261226T200000Z
-UID:gG1pj82NPg
+DTSTART:20261229T235000Z
+DTEND:20261230T023500Z
+DTSTAMP:20261229T235000Z
+UID:XSnyqxrBpy
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -18,32 +18,15 @@ DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
  heart of its unfolding mystery. As enemies close in\, Paul must confront t
  he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 12:15
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20261226T234500Z
-DTEND:20261227T023000Z
-DTSTAMP:20261226T234500Z
-UID:UE7ouLdDQI
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:00
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261227T033000Z
-DTEND:20261227T061500Z
-DTSTAMP:20261227T033000Z
-UID:ChYEdX5N5i
+DTSTART:20261230T033000Z
+DTEND:20261230T061500Z
+DTSTAMP:20261230T033000Z
+UID:r3nSdQabPU
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -108,10 +91,27 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20261225T234500Z
-DTEND:20261226T023000Z
-DTSTAMP:20261225T234500Z
-UID:JD2v2Bj0q5
+DTSTART:20261226T200000Z
+DTEND:20261226T224500Z
+DTSTAMP:20261226T200000Z
+UID:gG1pj82NPg
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 12:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261226T234500Z
+DTEND:20261227T023000Z
+DTSTAMP:20261226T234500Z
+UID:UE7ouLdDQI
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -125,10 +125,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20261226T033000Z
-DTEND:20261226T061500Z
-DTSTAMP:20261226T033000Z
-UID:0A5DZ9CRIb
+DTSTART:20261227T033000Z
+DTEND:20261227T061500Z
+DTSTAMP:20261227T033000Z
+UID:ChYEdX5N5i
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -142,27 +142,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20270103T203000Z
-DTEND:20270103T231500Z
-DTSTAMP:20270103T203000Z
-UID:90OtpP81FJ
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 12:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270103T235000Z
-DTEND:20270104T023500Z
-DTSTAMP:20270103T235000Z
-UID:hcFM2LURPS
+DTSTART:20270104T235000Z
+DTEND:20270105T023500Z
+DTSTAMP:20270104T235000Z
+UID:5kO6nvK41e
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -176,10 +159,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20270104T033000Z
-DTEND:20270104T061500Z
-DTSTAMP:20270104T033000Z
-UID:HyPifXct4H
+DTSTART:20270105T033000Z
+DTEND:20270105T061500Z
+DTSTAMP:20270105T033000Z
+UID:aLIqRUswbe
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -261,6 +244,57 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
+DTSTART:20270103T203000Z
+DTEND:20270103T231500Z
+DTSTAMP:20270103T203000Z
+UID:90OtpP81FJ
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 12:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270103T235000Z
+DTEND:20270104T023500Z
+DTSTAMP:20270103T235000Z
+UID:hcFM2LURPS
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270104T033000Z
+DTEND:20270104T061500Z
+DTSTAMP:20270104T033000Z
+UID:HyPifXct4H
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
 DTSTART:20270101T203000Z
 DTEND:20270101T231500Z
 DTSTAMP:20270101T203000Z
@@ -308,225 +342,6 @@ DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  heart of its unfolding mystery. As enemies close in\, Paul must confront t
  he true cost of power and the fate of those he loves the most.\n\nhttps://
  www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270105T235000Z
-DTEND:20270106T023500Z
-DTSTAMP:20270105T235000Z
-UID:rDy4txlvYN
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270106T033000Z
-DTEND:20270106T061500Z
-DTSTAMP:20270106T033000Z
-UID:SbL2Na7yoH
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270104T235000Z
-DTEND:20270105T023500Z
-DTSTAMP:20270104T235000Z
-UID:5kO6nvK41e
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270105T033000Z
-DTEND:20270105T061500Z
-DTSTAMP:20270105T033000Z
-UID:aLIqRUswbe
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270107T235000Z
-DTEND:20270108T023500Z
-DTSTAMP:20270107T235000Z
-UID:uxDgKUtxZw
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270108T033000Z
-DTEND:20270108T061500Z
-DTSTAMP:20270108T033000Z
-UID:T94muoxpUo
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270106T235000Z
-DTEND:20270107T023500Z
-DTSTAMP:20270106T235000Z
-UID:M05r3XTGVv
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270107T033000Z
-DTEND:20270107T061500Z
-DTSTAMP:20270107T033000Z
-UID:gGItweeWrL
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261229T235000Z
-DTEND:20261230T023500Z
-DTSTAMP:20261229T235000Z
-UID:XSnyqxrBpy
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261230T033000Z
-DTEND:20261230T061500Z
-DTSTAMP:20261230T033000Z
-UID:r3nSdQabPU
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261228T235000Z
-DTEND:20261229T023500Z
-DTSTAMP:20261228T235000Z
-UID:8F9b4Us4D5
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261229T033000Z
-DTEND:20261229T061500Z
-DTSTAMP:20261229T033000Z
-UID:GPFmWkpTt0
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Steel Magnolias (1989)
-DTSTART:20270117T190000Z
-DTEND:20270117T211500Z
-DTSTAMP:20270117T190000Z
-UID:u2gThjBBeA
-DESCRIPTION:Duration: 118 mins (1h58m)\n\nCommunity Screenings This 1989 
- comedic drama\, based on the play by Robert Harling\, tells the story of a
-  young beautician\, newly arrived in a small Louisiana town\, who finds wo
- rk at the local salon\, where a small group of women share a close bond of
-  friendship and welcome her into the fold.\n\nhttps://www.siff.net/program
- s-and-events/community-screenings/steel-magnolias\n\nEstimated start: 11:1
- 5
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
@@ -581,6 +396,157 @@ DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261228T235000Z
+DTEND:20261229T023500Z
+DTSTAMP:20261228T235000Z
+UID:8F9b4Us4D5
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20261229T033000Z
+DTEND:20261229T061500Z
+DTSTAMP:20261229T033000Z
+UID:GPFmWkpTt0
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270106T235000Z
+DTEND:20270107T023500Z
+DTSTAMP:20270106T235000Z
+UID:M05r3XTGVv
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270107T033000Z
+DTEND:20270107T061500Z
+DTSTAMP:20270107T033000Z
+UID:gGItweeWrL
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270105T235000Z
+DTEND:20270106T023500Z
+DTSTAMP:20270105T235000Z
+UID:rDy4txlvYN
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270106T033000Z
+DTEND:20270106T061500Z
+DTSTAMP:20270106T033000Z
+UID:SbL2Na7yoH
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270107T235000Z
+DTEND:20270108T023500Z
+DTSTAMP:20270107T235000Z
+UID:uxDgKUtxZw
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270108T033000Z
+DTEND:20270108T061500Z
+DTSTAMP:20270108T033000Z
+UID:T94muoxpUo
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Steel Magnolias (1989)
+DTSTART:20270117T190000Z
+DTEND:20270117T211500Z
+DTSTAMP:20270117T190000Z
+UID:u2gThjBBeA
+DESCRIPTION:Duration: 118 mins (1h58m)\n\nCommunity Screenings This 1989 
+ comedic drama\, based on the play by Robert Harling\, tells the story of a
+  young beautician\, newly arrived in a small Louisiana town\, who finds wo
+ rk at the local salon\, where a small group of women share a close bond of
+  friendship and welcome her into the fold.\n\nhttps://www.siff.net/program
+ s-and-events/community-screenings/steel-magnolias\n\nEstimated start: 11:1
+ 5
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Prestige 70mm (2006)
 DTSTART:20270130T000000Z
 DTEND:20270130T023500Z
@@ -613,87 +579,6 @@ DTSTART:20270130T033000Z
 DTEND:20270130T060500Z
 DTSTAMP:20270130T033000Z
 UID:Pco2eIhonx
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270130T203000Z
-DTEND:20270130T230500Z
-DTSTAMP:20270130T203000Z
-UID:7urZkf4tYb
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 12:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270131T000000Z
-DTEND:20270131T023500Z
-DTSTAMP:20270131T000000Z
-UID:T77UA8YcVf
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270131T033000Z
-DTEND:20270131T060500Z
-DTSTAMP:20270131T033000Z
-UID:bWyx2T01CQ
 DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
  n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
  tige\, the twisting\, turning story that\, like all great magic tricks\, s
@@ -798,10 +683,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270204T001500Z
-DTEND:20270204T025000Z
-DTSTAMP:20270204T001500Z
-UID:0HfjXNHNWe
+DTSTART:20270130T203000Z
+DTEND:20270130T230500Z
+DTSTAMP:20270130T203000Z
+UID:7urZkf4tYb
 DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
  n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
  tige\, the twisting\, turning story that\, like all great magic tricks\, s
@@ -820,15 +705,42 @@ DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
  .The Prestige: 20th Anniversary contains several sequences with flashing 
  lights that may affect those who are susceptible to photosensitive epileps
  y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 16:30
+ ters/the-prestige-(70mm)\n\nEstimated start: 12:45
 LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270204T033000Z
-DTEND:20270204T060500Z
-DTSTAMP:20270204T033000Z
-UID:QT2na3UXgi
+DTSTART:20270131T000000Z
+DTEND:20270131T023500Z
+DTSTAMP:20270131T000000Z
+UID:T77UA8YcVf
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270131T033000Z
+DTEND:20270131T060500Z
+DTSTAMP:20270131T033000Z
+UID:bWyx2T01CQ
 DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
  n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
  tige\, the twisting\, turning story that\, like all great magic tricks\, s
@@ -883,6 +795,60 @@ DTSTART:20270203T033000Z
 DTEND:20270203T060500Z
 DTSTAMP:20270203T033000Z
 UID:m1haE7DpnF
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270204T001500Z
+DTEND:20270204T025000Z
+DTSTAMP:20270204T001500Z
+UID:0HfjXNHNWe
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270204T033000Z
+DTEND:20270204T060500Z
+DTSTAMP:20270204T033000Z
+UID:QT2na3UXgi
 DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
  n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
  tige\, the twisting\, turning story that\, like all great magic tricks\, s
