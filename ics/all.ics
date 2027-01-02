@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 SIFF (all venues)
 X-WR-CALNAME:🎬 SIFF (all venues)
-LAST-MODIFIED:20261231T175022Z
+LAST-MODIFIED:20270102T165635Z
 BEGIN:VEVENT
 SUMMARY:All of a Sudden
 DTSTART:20270103T201500Z
@@ -183,25 +183,40 @@ LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:All of a Sudden
-DTSTART:20270106T233000Z
-DTEND:20270107T030000Z
-DTSTAMP:20270106T233000Z
-UID:H6F2FZAtoi
+DTSTART:20270102T201500Z
+DTEND:20270102T234500Z
+DTSTAMP:20270102T201500Z
+UID:cOcAaamZxe
 DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
   a nursing home in the Paris suburbs\, defies convention by adopting the 
  ‘Humanitude’ method despite her team’s resistance. Her encounter wit
  h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
  fe. Together\, they turn the facility into a symbol of resistance and huma
  nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 15:45
+ ters/all-of-a-sudden\n\nEstimated start: 12:30
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:All of a Sudden
-DTSTART:20270107T024500Z
-DTEND:20270107T061500Z
-DTSTAMP:20270107T024500Z
-UID:6ahua5cuOm
+DTSTART:20270102T231500Z
+DTEND:20270103T024500Z
+DTSTAMP:20270102T231500Z
+UID:jQJ45lc8mJ
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 15:30
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20270103T024500Z
+DTEND:20270103T061500Z
+DTSTAMP:20270103T024500Z
+UID:8FNOyqQSKu
 DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
   a nursing home in the Paris suburbs\, defies convention by adopting the 
  ‘Humanitude’ method despite her team’s resistance. Her encounter wit
@@ -213,10 +228,27 @@ LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20270106T235000Z
-DTEND:20270107T023500Z
-DTSTAMP:20270106T235000Z
-UID:M05r3XTGVv
+DTSTART:20270102T203000Z
+DTEND:20270102T231500Z
+DTSTAMP:20270102T203000Z
+UID:HQwXdOhkhl
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 12:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270102T235000Z
+DTEND:20270103T023500Z
+DTSTAMP:20270102T235000Z
+UID:Yxl81cIxg7
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -230,10 +262,10 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART:20270107T033000Z
-DTEND:20270107T061500Z
-DTSTAMP:20270107T033000Z
-UID:gGItweeWrL
+DTSTART:20270103T033000Z
+DTEND:20270103T061500Z
+DTSTAMP:20270103T033000Z
+UID:vgTvCXwUWm
 DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
  wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
  ess Emperor\, Paul must face the consequences of his reign as old allies r
@@ -247,23 +279,36 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Debut
-DTSTART:20270107T000000Z
-DTEND:20270107T020000Z
-DTSTAMP:20270107T000000Z
-UID:T8yg3CNfq4
+DTSTART:20270102T203000Z
+DTEND:20270102T223000Z
+DTSTAMP:20270102T203000Z
+UID:4Yl5v2esGN
 DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
  orld comedy\, Julianne Moore flings herself with delicious abandon into th
  e role of a middle-aged New Jersey housewife who gets a part in a local st
  age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:15
+ /in-theaters/the-debut\n\nEstimated start: 12:45
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270102T235000Z
+DTEND:20270103T015000Z
+DTSTAMP:20270102T235000Z
+UID:kIVPXuk1JP
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 16:05
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Debut
-DTSTART:20270107T033000Z
-DTEND:20270107T053000Z
-DTSTAMP:20270107T033000Z
-UID:rTEyDPgw14
+DTSTART:20270103T033000Z
+DTEND:20270103T053000Z
+DTSTAMP:20270103T033000Z
+UID:K8ptgJFjQn
 DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
  orld comedy\, Julianne Moore flings herself with delicious abandon into th
  e role of a middle-aged New Jersey housewife who gets a part in a local st
@@ -273,24 +318,38 @@ LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20270107T001500Z
-DTEND:20270107T023000Z
-DTSTAMP:20270107T001500Z
-UID:54kYVTdIlw
+DTSTART:20270102T204500Z
+DTEND:20270102T230000Z
+DTSTAMP:20270102T204500Z
+UID:DGPUefTdqh
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
  of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
  ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20270107T034500Z
-DTEND:20270107T060000Z
-DTSTAMP:20270107T034500Z
-UID:0IgSbT2klR
+DTSTART:20270103T003000Z
+DTEND:20270103T024500Z
+DTSTAMP:20270103T003000Z
+UID:QhqqrNk35f
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270103T034500Z
+DTEND:20270103T060000Z
+DTSTAMP:20270103T034500Z
+UID:SFSC0atTCX
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
@@ -300,273 +359,109 @@ DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:My Undesirable Friends Part II - Exile (chs. 4-5)
-DTSTART:20270107T020000Z
-DTEND:20270107T050000Z
-DTSTAMP:20270107T020000Z
-UID:BoMYeQ8hiK
-DESCRIPTION:Duration: 164 mins (2h44m)\n\nMy Undesirable Friends: Part II 
- - Exile A community of young journalists are forced to flee when Russia t
- urns telling the truth into a crime. As their country wages a criminal war
-  they oppose\, they must figure out how to keep working from exile\, relyi
- ng on friendship and dark humor to get through dark times. Total running 
- time for this screening is 164 minutes.Chapter 4: Our Army Chapter 5: The
-  Normal Not Normal Chapters 1-3 will be screened separately.\n\nhttps://ww
- w.siff.net/cinema/in-theaters/my-undesirable-friends-part-ii-exile/my-unde
- sirable-friends-part-ii-exile-(chapters-4-5)\n\nEstimated start: 18:15
+SUMMARY:Artificial
+DTSTART:20270109T000000Z
+DTEND:20270109T023500Z
+DTSTAMP:20270109T000000Z
+UID:KY5RH8Zv5W
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
+ a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
+  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
+ rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
+ ed start: 16:15
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Artificial
+DTSTART:20270109T030000Z
+DTEND:20270109T053500Z
+DTSTAMP:20270109T030000Z
+UID:NG0L4ur05g
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
+ a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
+  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
+ rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
+ ed start: 19:15
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270109T001500Z
+DTEND:20270109T021500Z
+DTSTAMP:20270109T001500Z
+UID:8xjFFxtCTq
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270109T032000Z
+DTEND:20270109T052000Z
+DTSTAMP:20270109T032000Z
+UID:FhQu6uy8k5
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 19:35
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270109T003000Z
+DTEND:20270109T024500Z
+DTSTAMP:20270109T003000Z
+UID:j9NsKnaR2Y
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270109T034000Z
+DTEND:20270109T055500Z
+DTSTAMP:20270109T034000Z
+UID:UVwPAVOCc0
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 19:55
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Friend's House is Here
+DTSTART:20270109T004500Z
+DTEND:20270109T024000Z
+DTSTAMP:20270109T004500Z
+UID:6fXZBavXtV
+DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
+ nd active participants in Tehran’s vibrant underground arts scene. But t
+ he risk of running afoul of the government is omnipresent\, forcing diffic
+ ult decisions.\n\nhttps://www.siff.net/cinema/in-theaters/the-friends-hous
+ e-is-here-yr\n\nEstimated start: 17:00
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20261231T205000Z
-DTEND:20261231T233500Z
-DTSTAMP:20261231T205000Z
-UID:4pHa10hPP3
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 13:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270101T003000Z
-DTEND:20270101T031500Z
-DTSTAMP:20270101T003000Z
-UID:qbs7mDyAkI
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20261231T220000Z
-DTEND:20270101T013000Z
-DTSTAMP:20261231T220000Z
-UID:vvtXBrQr2c
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 14:15
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20261231T223000Z
-DTEND:20270101T004500Z
-DTSTAMP:20261231T223000Z
-UID:7Hv21iIKWi
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 14:45
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270101T021500Z
-DTEND:20270101T043000Z
-DTSTAMP:20270101T021500Z
-UID:W382Iih4pE
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 18:30
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20261231T231500Z
-DTEND:20270101T011500Z
-DTSTAMP:20261231T231500Z
-UID:ZjseJeMScV
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 15:30
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270101T023000Z
-DTEND:20270101T043000Z
-DTSTAMP:20270101T023000Z
-UID:QYpkFX2Ja9
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 18:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Moulin Rouge!  (2001)
-DTSTART:20270101T020000Z
-DTEND:20270101T042500Z
-DTSTAMP:20270101T020000Z
-UID:D4esmlSPHd
-DESCRIPTION:Duration: 127 mins (2h07m)\n\nSIFF Holiday Favorites Sing in t
- he new year with Baz Luhrmann's musical spectacular—complete with free b
- ling rings. The show ends in time to head over to the Space Needle and ca
- tch the New Year's fireworks while shouting "Rooooooxannnne!" at the sky.
- \n\nhttps://www.siff.net/programs-and-events/holiday-favorites/moulin-roug
- e-new-years-eve-sing-along\n\nEstimated start: 18:15
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270104T233000Z
-DTEND:20270105T030000Z
-DTSTAMP:20270104T233000Z
-UID:2p9ZVVv0Av
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 15:45
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270105T024500Z
-DTEND:20270105T061500Z
-DTSTAMP:20270105T024500Z
-UID:B7KHKwExkw
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 19:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270104T235000Z
-DTEND:20270105T023500Z
-DTSTAMP:20270104T235000Z
-UID:5kO6nvK41e
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270105T033000Z
-DTEND:20270105T061500Z
-DTSTAMP:20270105T033000Z
-UID:aLIqRUswbe
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270105T000000Z
-DTEND:20270105T020000Z
-DTSTAMP:20270105T000000Z
-UID:8Wk2OEZECt
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270105T033000Z
-DTEND:20270105T053000Z
-DTSTAMP:20270105T033000Z
-UID:TEWf8fCNis
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270105T001500Z
-DTEND:20270105T023000Z
-DTSTAMP:20270105T001500Z
-UID:nVlVPBXids
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270105T034500Z
-DTEND:20270105T060000Z
-DTSTAMP:20270105T034500Z
-UID:aN6PoZpO6I
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:My Undesirable Friends Part II - Exile (chs. 1-3)
-DTSTART:20270105T020000Z
-DTEND:20270105T053000Z
-DTSTAMP:20270105T020000Z
-UID:F9h0os2ekm
-DESCRIPTION:Duration: 192 mins (3h12m)\n\nMy Undesirable Friends: Part II 
- - Exile A community of young journalists are forced to flee when Russia t
- urns telling the truth into a crime. As their country wages a criminal war
-  they oppose\, they must figure out how to keep working from exile\, relyi
- ng on friendship and dark humor to get through dark times. Total running 
- time for this screening is 191 minutes.Chapter 1: The Flies Chapter 2: No
- t Home Chapter 3: Strangers Everywhere Chapters 4-5 will be screened sepa
- rately.\n\nhttps://www.siff.net/cinema/in-theaters/my-undesirable-friends-
- part-ii-exile/my-undesirable-friends-part-ii-exile-(chapters-1-3)\n\nEstim
- ated start: 18:15
+SUMMARY:The Friend's House is Here
+DTSTART:20270109T033000Z
+DTEND:20270109T052500Z
+DTSTAMP:20270109T033000Z
+UID:O2Tb4SbQgR
+DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
+ nd active participants in Tehran’s vibrant underground arts scene. But t
+ he risk of running afoul of the government is omnipresent\, forcing diffic
+ ult decisions.\n\nhttps://www.siff.net/cinema/in-theaters/the-friends-hous
+ e-is-here-yr\n\nEstimated start: 19:45
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
@@ -738,109 +633,139 @@ DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Artificial
-DTSTART:20270109T000000Z
-DTEND:20270109T023500Z
-DTSTAMP:20270109T000000Z
-UID:KY5RH8Zv5W
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
- a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
-  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
- rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
- ed start: 16:15
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Artificial
-DTSTART:20270109T030000Z
-DTEND:20270109T053500Z
-DTSTAMP:20270109T030000Z
-UID:NG0L4ur05g
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
- a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
-  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
- rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
- ed start: 19:15
+SUMMARY:All of a Sudden
+DTSTART:20270104T233000Z
+DTEND:20270105T030000Z
+DTSTAMP:20270104T233000Z
+UID:2p9ZVVv0Av
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 15:45
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20270105T024500Z
+DTEND:20270105T061500Z
+DTSTAMP:20270105T024500Z
+UID:B7KHKwExkw
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 19:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270104T235000Z
+DTEND:20270105T023500Z
+DTSTAMP:20270104T235000Z
+UID:5kO6nvK41e
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270105T033000Z
+DTEND:20270105T061500Z
+DTSTAMP:20270105T033000Z
+UID:aLIqRUswbe
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Debut
-DTSTART:20270109T001500Z
-DTEND:20270109T021500Z
-DTSTAMP:20270109T001500Z
-UID:8xjFFxtCTq
+DTSTART:20270105T000000Z
+DTEND:20270105T020000Z
+DTSTAMP:20270105T000000Z
+UID:8Wk2OEZECt
 DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
  orld comedy\, Julianne Moore flings herself with delicious abandon into th
  e role of a middle-aged New Jersey housewife who gets a part in a local st
  age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+ /in-theaters/the-debut\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Debut
-DTSTART:20270109T032000Z
-DTEND:20270109T052000Z
-DTSTAMP:20270109T032000Z
-UID:FhQu6uy8k5
+DTSTART:20270105T033000Z
+DTEND:20270105T053000Z
+DTSTAMP:20270105T033000Z
+UID:TEWf8fCNis
 DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
  orld comedy\, Julianne Moore flings herself with delicious abandon into th
  e role of a middle-aged New Jersey housewife who gets a part in a local st
  age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 19:35
+ /in-theaters/the-debut\n\nEstimated start: 19:45
 LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20270109T003000Z
-DTEND:20270109T024500Z
-DTSTAMP:20270109T003000Z
-UID:j9NsKnaR2Y
+DTSTART:20270105T001500Z
+DTEND:20270105T023000Z
+DTSTAMP:20270105T001500Z
+UID:nVlVPBXids
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
  of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
  ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20270109T034000Z
-DTEND:20270109T055500Z
-DTSTAMP:20270109T034000Z
-UID:UVwPAVOCc0
+DTSTART:20270105T034500Z
+DTEND:20270105T060000Z
+DTSTAMP:20270105T034500Z
+UID:aN6PoZpO6I
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
  of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
  ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 19:55
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Friend's House is Here
-DTSTART:20270109T004500Z
-DTEND:20270109T024000Z
-DTSTAMP:20270109T004500Z
-UID:6fXZBavXtV
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
- nd active participants in Tehran’s vibrant underground arts scene. But t
- he risk of running afoul of the government is omnipresent\, forcing diffic
- ult decisions.\n\nhttps://www.siff.net/cinema/in-theaters/the-friends-hous
- e-is-here-yr\n\nEstimated start: 17:00
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Friend's House is Here
-DTSTART:20270109T033000Z
-DTEND:20270109T052500Z
-DTSTAMP:20270109T033000Z
-UID:O2Tb4SbQgR
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
- nd active participants in Tehran’s vibrant underground arts scene. But t
- he risk of running afoul of the government is omnipresent\, forcing diffic
- ult decisions.\n\nhttps://www.siff.net/cinema/in-theaters/the-friends-hous
- e-is-here-yr\n\nEstimated start: 19:45
+SUMMARY:My Undesirable Friends Part II - Exile (chs. 1-3)
+DTSTART:20270105T020000Z
+DTEND:20270105T053000Z
+DTSTAMP:20270105T020000Z
+UID:F9h0os2ekm
+DESCRIPTION:Duration: 192 mins (3h12m)\n\nMy Undesirable Friends: Part II 
+ - Exile A community of young journalists are forced to flee when Russia t
+ urns telling the truth into a crime. As their country wages a criminal war
+  they oppose\, they must figure out how to keep working from exile\, relyi
+ ng on friendship and dark humor to get through dark times. Total running 
+ time for this screening is 191 minutes.Chapter 1: The Flies Chapter 2: No
+ t Home Chapter 3: Strangers Everywhere Chapters 4-5 will be screened sepa
+ rately.\n\nhttps://www.siff.net/cinema/in-theaters/my-undesirable-friends-
+ part-ii-exile/my-undesirable-friends-part-ii-exile-(chapters-1-3)\n\nEstim
+ ated start: 18:15
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
@@ -1003,109 +928,138 @@ DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
 LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Artificial
-DTSTART:20270113T000000Z
-DTEND:20270113T023500Z
-DTSTAMP:20270113T000000Z
-UID:HwNo3ggQry
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
- a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
-  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
- rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
- ed start: 16:15
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Artificial
-DTSTART:20270113T030000Z
-DTEND:20270113T053500Z
-DTSTAMP:20270113T030000Z
-UID:b9h9sOGQWx
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
- a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
-  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
- rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
- ed start: 19:15
+SUMMARY:All of a Sudden
+DTSTART:20270106T233000Z
+DTEND:20270107T030000Z
+DTSTAMP:20270106T233000Z
+UID:H6F2FZAtoi
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 15:45
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20270107T024500Z
+DTEND:20270107T061500Z
+DTSTAMP:20270107T024500Z
+UID:6ahua5cuOm
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 19:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270106T235000Z
+DTEND:20270107T023500Z
+DTSTAMP:20270106T235000Z
+UID:M05r3XTGVv
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270107T033000Z
+DTEND:20270107T061500Z
+DTSTAMP:20270107T033000Z
+UID:gGItweeWrL
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Debut
-DTSTART:20270113T001500Z
-DTEND:20270113T021500Z
-DTSTAMP:20270113T001500Z
-UID:rkgBNSYPuP
+DTSTART:20270107T000000Z
+DTEND:20270107T020000Z
+DTSTAMP:20270107T000000Z
+UID:T8yg3CNfq4
 DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
  orld comedy\, Julianne Moore flings herself with delicious abandon into th
  e role of a middle-aged New Jersey housewife who gets a part in a local st
  age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+ /in-theaters/the-debut\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Debut
-DTSTART:20270113T032000Z
-DTEND:20270113T052000Z
-DTSTAMP:20270113T032000Z
-UID:tK0pyUXOHn
+DTSTART:20270107T033000Z
+DTEND:20270107T053000Z
+DTSTAMP:20270107T033000Z
+UID:rTEyDPgw14
 DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
  orld comedy\, Julianne Moore flings herself with delicious abandon into th
  e role of a middle-aged New Jersey housewife who gets a part in a local st
  age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 19:35
+ /in-theaters/the-debut\n\nEstimated start: 19:45
 LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20270113T003000Z
-DTEND:20270113T024500Z
-DTSTAMP:20270113T003000Z
-UID:XObHLaiq6m
+DTSTART:20270107T001500Z
+DTEND:20270107T023000Z
+DTSTAMP:20270107T001500Z
+UID:54kYVTdIlw
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
  of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
  ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf
-DTSTART:20270113T034000Z
-DTEND:20270113T055500Z
-DTSTAMP:20270113T034000Z
-UID:58a1WUrHCe
+DTSTART:20270107T034500Z
+DTEND:20270107T060000Z
+DTSTAMP:20270107T034500Z
+UID:0IgSbT2klR
 DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
   superstition becomes terrifyingly real when a ravenous creature begins to
   stalk the countryside. While a local farmer struggles beneath the weight 
  of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
  ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 19:55
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Friend's House is Here
-DTSTART:20270113T004500Z
-DTEND:20270113T024000Z
-DTSTAMP:20270113T004500Z
-UID:RAhAmw8fdO
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
- nd active participants in Tehran’s vibrant underground arts scene. But t
- he risk of running afoul of the government is omnipresent\, forcing diffic
- ult decisions.\n\nhttps://www.siff.net/cinema/in-theaters/the-friends-hous
- e-is-here-yr\n\nEstimated start: 17:00
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Friend's House is Here
-DTSTART:20270113T033000Z
-DTEND:20270113T052500Z
-DTSTAMP:20270113T033000Z
-UID:FL9HdtAZJj
-DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
- nd active participants in Tehran’s vibrant underground arts scene. But t
- he risk of running afoul of the government is omnipresent\, forcing diffic
- ult decisions.\n\nhttps://www.siff.net/cinema/in-theaters/the-friends-hous
- e-is-here-yr\n\nEstimated start: 19:45
+SUMMARY:My Undesirable Friends Part II - Exile (chs. 4-5)
+DTSTART:20270107T020000Z
+DTEND:20270107T050000Z
+DTSTAMP:20270107T020000Z
+UID:BoMYeQ8hiK
+DESCRIPTION:Duration: 164 mins (2h44m)\n\nMy Undesirable Friends: Part II 
+ - Exile A community of young journalists are forced to flee when Russia t
+ urns telling the truth into a crime. As their country wages a criminal war
+  they oppose\, they must figure out how to keep working from exile\, relyi
+ ng on friendship and dark humor to get through dark times. Total running 
+ time for this screening is 164 minutes.Chapter 4: Our Army Chapter 5: The
+  Normal Not Normal Chapters 1-3 will be screened separately.\n\nhttps://ww
+ w.siff.net/cinema/in-theaters/my-undesirable-friends-part-ii-exile/my-unde
+ sirable-friends-part-ii-exile-(chapters-4-5)\n\nEstimated start: 18:15
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
@@ -1217,6 +1171,122 @@ DESCRIPTION:Duration: 125 mins (2h05m)\n\nSIFF Movie ClubA gender-question
 LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20270107T233000Z
+DTEND:20270108T030000Z
+DTSTAMP:20270107T233000Z
+UID:FNTJ5haX4f
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 15:45
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270107T235000Z
+DTEND:20270108T023500Z
+DTSTAMP:20270107T235000Z
+UID:uxDgKUtxZw
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270108T033000Z
+DTEND:20270108T061500Z
+DTSTAMP:20270108T033000Z
+UID:T94muoxpUo
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+DTSTAMP:20270108T000000Z
+UID:2kYZpcUCni
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270108T032000Z
+DTEND:20270108T052000Z
+DTSTAMP:20270108T032000Z
+UID:nLsKXHCH55
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 19:35
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270108T001500Z
+DTEND:20270108T023000Z
+DTSTAMP:20270108T001500Z
+UID:QaEJVn7iXn
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270108T034000Z
+DTEND:20270108T055500Z
+DTSTAMP:20270108T034000Z
+UID:v6704J7S2k
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 19:55
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Artificial
+DTSTART:20270108T030000Z
+DTEND:20270108T053500Z
+DTSTAMP:20270108T030000Z
+UID:0stGkY0Fds
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
+ a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
+  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
+ rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
+ ed start: 19:15
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Artificial
 DTSTART:20270114T000000Z
 DTEND:20270114T023500Z
@@ -1315,6 +1385,230 @@ DTSTART:20270114T033000Z
 DTEND:20270114T052500Z
 DTSTAMP:20270114T033000Z
 UID:xKUb9Gh2i8
+DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
+ nd active participants in Tehran’s vibrant underground arts scene. But t
+ he risk of running afoul of the government is omnipresent\, forcing diffic
+ ult decisions.\n\nhttps://www.siff.net/cinema/in-theaters/the-friends-hous
+ e-is-here-yr\n\nEstimated start: 19:45
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20270105T233000Z
+DTEND:20270106T030000Z
+DTSTAMP:20270105T233000Z
+UID:J1HA1a3thn
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 15:45
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART:20270106T024500Z
+DTEND:20270106T061500Z
+DTSTAMP:20270106T024500Z
+UID:JJEE33cWv2
+DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
+  a nursing home in the Paris suburbs\, defies convention by adopting the 
+ ‘Humanitude’ method despite her team’s resistance. Her encounter wit
+ h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
+ fe. Together\, they turn the facility into a symbol of resistance and huma
+ nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/all-of-a-sudden\n\nEstimated start: 19:00
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270105T235000Z
+DTEND:20270106T023500Z
+DTSTAMP:20270105T235000Z
+UID:rDy4txlvYN
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part Three
+DTSTART:20270106T033000Z
+DTEND:20270106T061500Z
+DTSTAMP:20270106T033000Z
+UID:SbL2Na7yoH
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
+ wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
+ ess Emperor\, Paul must face the consequences of his reign as old allies r
+ eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
+ . Haunted by visions of Imperial collapse and the reappearance of his long
+ -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
+ heart of its unfolding mystery. As enemies close in\, Paul must confront t
+ he true cost of power and the fate of those he loves the most.\n\nhttps://
+ www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270106T000000Z
+DTEND:20270106T020000Z
+DTSTAMP:20270106T000000Z
+UID:WdJesOhcS7
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270106T033000Z
+DTEND:20270106T053000Z
+DTSTAMP:20270106T033000Z
+UID:5mOrxU0kBB
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270106T001500Z
+DTEND:20270106T023000Z
+DTSTAMP:20270106T001500Z
+UID:ZcQ5BTafes
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270106T034500Z
+DTEND:20270106T060000Z
+DTSTAMP:20270106T034500Z
+UID:pj2JknhW2m
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Artificial
+DTSTART:20270113T000000Z
+DTEND:20270113T023500Z
+DTSTAMP:20270113T000000Z
+UID:HwNo3ggQry
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
+ a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
+  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
+ rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
+ ed start: 16:15
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Artificial
+DTSTART:20270113T030000Z
+DTEND:20270113T053500Z
+DTSTAMP:20270113T030000Z
+UID:b9h9sOGQWx
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
+ a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
+  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
+ rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
+ ed start: 19:15
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270113T001500Z
+DTEND:20270113T021500Z
+DTSTAMP:20270113T001500Z
+UID:rkgBNSYPuP
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Debut
+DTSTART:20270113T032000Z
+DTEND:20270113T052000Z
+DTSTAMP:20270113T032000Z
+UID:tK0pyUXOHn
+DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
+ orld comedy\, Julianne Moore flings herself with delicious abandon into th
+ e role of a middle-aged New Jersey housewife who gets a part in a local st
+ age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
+ /in-theaters/the-debut\n\nEstimated start: 19:35
+LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270113T003000Z
+DTEND:20270113T024500Z
+DTSTAMP:20270113T003000Z
+UID:XObHLaiq6m
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf
+DTSTART:20270113T034000Z
+DTEND:20270113T055500Z
+DTSTAMP:20270113T034000Z
+UID:58a1WUrHCe
+DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
+  superstition becomes terrifyingly real when a ravenous creature begins to
+  stalk the countryside. While a local farmer struggles beneath the weight 
+ of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
+ ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
+ ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 19:55
+LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Friend's House is Here
+DTSTART:20270113T004500Z
+DTEND:20270113T024000Z
+DTSTAMP:20270113T004500Z
+UID:RAhAmw8fdO
+DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
+ nd active participants in Tehran’s vibrant underground arts scene. But t
+ he risk of running afoul of the government is omnipresent\, forcing diffic
+ ult decisions.\n\nhttps://www.siff.net/cinema/in-theaters/the-friends-hous
+ e-is-here-yr\n\nEstimated start: 17:00
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Friend's House is Here
+DTSTART:20270113T033000Z
+DTEND:20270113T052500Z
+DTSTAMP:20270113T033000Z
+UID:FL9HdtAZJj
 DESCRIPTION:Duration: 96 mins (1h36m)\n\nPari and Hanna are best friends a
  nd active participants in Tehran’s vibrant underground arts scene. But t
  he risk of running afoul of the government is omnipresent\, forcing diffic
@@ -1554,6 +1848,141 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270130T203000Z
+DTEND:20270130T230500Z
+DTSTAMP:20270130T203000Z
+UID:7urZkf4tYb
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 12:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270131T000000Z
+DTEND:20270131T023500Z
+DTSTAMP:20270131T000000Z
+UID:T77UA8YcVf
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 16:15
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270131T033000Z
+DTEND:20270131T060500Z
+DTSTAMP:20270131T033000Z
+UID:bWyx2T01CQ
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270202T001500Z
+DTEND:20270202T025000Z
+DTSTAMP:20270202T001500Z
+UID:GxAJZC3T6x
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270202T033000Z
+DTEND:20270202T060500Z
+DTSTAMP:20270202T033000Z
+UID:V46g8xEynI
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
 DTSTART:20270131T203000Z
 DTEND:20270131T230500Z
 DTSTAMP:20270131T203000Z
@@ -1635,665 +2064,6 @@ LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270130T203000Z
-DTEND:20270130T230500Z
-DTSTAMP:20270130T203000Z
-UID:7urZkf4tYb
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 12:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270131T000000Z
-DTEND:20270131T023500Z
-DTSTAMP:20270131T000000Z
-UID:T77UA8YcVf
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270131T033000Z
-DTEND:20270131T060500Z
-DTSTAMP:20270131T033000Z
-UID:bWyx2T01CQ
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270102T201500Z
-DTEND:20270102T234500Z
-DTSTAMP:20270102T201500Z
-UID:cOcAaamZxe
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 12:30
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270102T231500Z
-DTEND:20270103T024500Z
-DTSTAMP:20270102T231500Z
-UID:jQJ45lc8mJ
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 15:30
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270103T024500Z
-DTEND:20270103T061500Z
-DTSTAMP:20270103T024500Z
-UID:8FNOyqQSKu
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 19:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270102T203000Z
-DTEND:20270102T231500Z
-DTSTAMP:20270102T203000Z
-UID:HQwXdOhkhl
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 12:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270102T235000Z
-DTEND:20270103T023500Z
-DTSTAMP:20270102T235000Z
-UID:Yxl81cIxg7
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270103T033000Z
-DTEND:20270103T061500Z
-DTSTAMP:20270103T033000Z
-UID:vgTvCXwUWm
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270102T203000Z
-DTEND:20270102T223000Z
-DTSTAMP:20270102T203000Z
-UID:4Yl5v2esGN
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 12:45
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270102T235000Z
-DTEND:20270103T015000Z
-DTSTAMP:20270102T235000Z
-UID:kIVPXuk1JP
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270103T033000Z
-DTEND:20270103T053000Z
-DTSTAMP:20270103T033000Z
-UID:K8ptgJFjQn
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270102T204500Z
-DTEND:20270102T230000Z
-DTSTAMP:20270102T204500Z
-UID:DGPUefTdqh
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270103T003000Z
-DTEND:20270103T024500Z
-DTSTAMP:20270103T003000Z
-UID:QhqqrNk35f
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270103T034500Z
-DTEND:20270103T060000Z
-DTSTAMP:20270103T034500Z
-UID:SFSC0atTCX
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270202T001500Z
-DTEND:20270202T025000Z
-DTSTAMP:20270202T001500Z
-UID:GxAJZC3T6x
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270202T033000Z
-DTEND:20270202T060500Z
-DTSTAMP:20270202T033000Z
-UID:V46g8xEynI
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270205T001500Z
-DTEND:20270205T025000Z
-DTSTAMP:20270205T001500Z
-UID:EYDe2thr9h
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
-DTSTART:20270205T033000Z
-DTEND:20270205T060500Z
-DTSTAMP:20270205T033000Z
-UID:w1WJWeyoRl
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
- n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
- tige\, the twisting\, turning story that\, like all great magic tricks\, s
- tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
- rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
- wo young\, passionate magicians – friends and partners until one fateful
-  night when their biggest trick goes terribly wrong. Now the bitterest of 
- enemies\, they will stop at nothing to learn each other’s secrets. As th
- eir rivalry escalates into a total obsession full of deceit and sabotage\,
-  they risk everything to become the greatest magician of all time. But not
- hing is as it seems\, so watch closely. The Prestige is directed by Christ
- opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
- sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
- \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
- st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
- .The Prestige: 20th Anniversary contains several sequences with flashing 
- lights that may affect those who are susceptible to photosensitive epileps
- y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
- ters/the-prestige-(70mm)\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270101T201500Z
-DTEND:20270101T234500Z
-DTSTAMP:20270101T201500Z
-UID:oWgqi0uh2V
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 12:30
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270101T231500Z
-DTEND:20270102T024500Z
-DTSTAMP:20270101T231500Z
-UID:4P3eA5JhXf
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 15:30
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270102T024500Z
-DTEND:20270102T061500Z
-DTSTAMP:20270102T024500Z
-UID:FO6C00TfBN
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 19:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270101T203000Z
-DTEND:20270101T231500Z
-DTSTAMP:20270101T203000Z
-UID:9WEIMmZLli
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 12:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270101T235000Z
-DTEND:20270102T023500Z
-DTSTAMP:20270101T235000Z
-UID:2Vsih51Ntv
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270102T033000Z
-DTEND:20270102T061500Z
-DTSTAMP:20270102T033000Z
-UID:3SCw7mFcrM
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270101T203000Z
-DTEND:20270101T223000Z
-DTSTAMP:20270101T203000Z
-UID:8mORtR3Rfk
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 12:45
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270101T235000Z
-DTEND:20270102T015000Z
-DTSTAMP:20270101T235000Z
-UID:n9g2RwxUn6
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270102T033000Z
-DTEND:20270102T053000Z
-DTSTAMP:20270102T033000Z
-UID:2S3RXqLpvj
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270101T204500Z
-DTEND:20270101T230000Z
-DTSTAMP:20270101T204500Z
-UID:W1BxFCIwAx
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 13:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270102T003000Z
-DTEND:20270102T024500Z
-DTSTAMP:20270102T003000Z
-UID:fkSeFumx47
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:45
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270102T034500Z
-DTEND:20270102T060000Z
-DTSTAMP:20270102T034500Z
-UID:YfFLBVurs6
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270107T233000Z
-DTEND:20270108T030000Z
-DTSTAMP:20270107T233000Z
-UID:FNTJ5haX4f
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 15:45
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270107T235000Z
-DTEND:20270108T023500Z
-DTSTAMP:20270107T235000Z
-UID:uxDgKUtxZw
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270108T033000Z
-DTEND:20270108T061500Z
-DTSTAMP:20270108T033000Z
-UID:T94muoxpUo
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270108T000000Z
-DTEND:20270108T020000Z
-DTSTAMP:20270108T000000Z
-UID:2kYZpcUCni
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270108T032000Z
-DTEND:20270108T052000Z
-DTSTAMP:20270108T032000Z
-UID:nLsKXHCH55
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 19:35
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270108T001500Z
-DTEND:20270108T023000Z
-DTSTAMP:20270108T001500Z
-UID:QaEJVn7iXn
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270108T034000Z
-DTEND:20270108T055500Z
-DTSTAMP:20270108T034000Z
-UID:v6704J7S2k
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 19:55
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Artificial
-DTSTART:20270108T030000Z
-DTEND:20270108T053500Z
-DTSTAMP:20270108T030000Z
-UID:0stGkY0Fds
-DESCRIPTION:Duration: 140 mins (2h20m)\n\nLuca Guadagnino’s comedic dram
- a tells the story of OpenAI and the tumultuous 2023 firing and rehiring of
-  its CEO\, Sam Altman\, set against a two-decade artificial intelligence a
- rms race.\n\nhttps://www.siff.net/cinema/in-theaters/artificial\n\nEstimat
- ed start: 19:15
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Prestige 70mm (2006)
 DTSTART:20270204T001500Z
 DTEND:20270204T025000Z
 DTSTAMP:20270204T001500Z
@@ -2365,6 +2135,60 @@ DESCRIPTION:Duration: 120 mins (2h00m)\n\nPresented by Skwala and YETI. T
  r!\n\nhttps://www.siff.net/cinema/in-theaters/fly-fishing-film-tour\n\nEst
  imated start: 19:15
 LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270205T001500Z
+DTEND:20270205T025000Z
+DTSTAMP:20270205T001500Z
+UID:EYDe2thr9h
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 16:30
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Prestige 70mm (2006)
+DTSTART:20270205T033000Z
+DTEND:20270205T060500Z
+DTSTAMP:20270205T033000Z
+UID:w1WJWeyoRl
+DESCRIPTION:Duration: 140 mins (2h20m)\n\nAward-winning actors Hugh Jackma
+ n\, Christian Bale\, Michael Caine and Scarlett Johansson star in The Pres
+ tige\, the twisting\, turning story that\, like all great magic tricks\, s
+ tays with you long after the final reveal. Robert Angier (Jackman)\, a cha
+ rismatic showman\, and Alfred Borden (Bale)\, a gifted illusionist\, are t
+ wo young\, passionate magicians – friends and partners until one fateful
+  night when their biggest trick goes terribly wrong. Now the bitterest of 
+ enemies\, they will stop at nothing to learn each other’s secrets. As th
+ eir rivalry escalates into a total obsession full of deceit and sabotage\,
+  they risk everything to become the greatest magician of all time. But not
+ hing is as it seems\, so watch closely. The Prestige is directed by Christ
+ opher Nolan from a screenplay by Jonathan Nolan and Christopher Nolan\, ba
+ sed on the novel by Christopher Priest. The film\, produced by Emma Thomas
+ \, Aaron Ryder and Christopher Nolan\, returns to theaters – for the fir
+ st time in 70MM film – via The Walt Disney Studios on January 29\, 2027
+ .The Prestige: 20th Anniversary contains several sequences with flashing 
+ lights that may affect those who are susceptible to photosensitive epileps
+ y or have other photosensitivities.\n\nhttps://www.siff.net/cinema/in-thea
+ ters/the-prestige-(70mm)\n\nEstimated start: 19:45
+LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Prestige 70mm (2006)
@@ -2496,19 +2320,6 @@ LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NT Live: Hay Fever
-DTSTART:20270228T220000Z
-DTEND:20270301T004500Z
-DTSTAMP:20270228T220000Z
-UID:nH6tNPre7b
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nStage to ScreenEmmy and Tony win
- ner Christine Baranski makes her West End debut alongside Academy Award-no
- minated stage and screen legend Richard E. Grant in Noël Coward’s irres
- istible comedy.\n\nhttps://www.siff.net/programs-and-events/stage-to-scree
- n/nt-live-hay-fever\n\nEstimated start: 14:15
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NT Live: Hay Fever
 DTSTART:20270302T023000Z
 DTEND:20270302T051500Z
 DTSTAMP:20270302T023000Z
@@ -2518,6 +2329,19 @@ DESCRIPTION:Duration: 150 mins (2h30m)\n\nStage to ScreenEmmy and Tony win
  minated stage and screen legend Richard E. Grant in Noël Coward’s irres
  istible comedy.\n\nhttps://www.siff.net/programs-and-events/stage-to-scree
  n/nt-live-hay-fever\n\nEstimated start: 18:45
+LOCATION:SIFF Film Center\, 305 Harrison Street
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NT Live: Hay Fever
+DTSTART:20270228T220000Z
+DTEND:20270301T004500Z
+DTSTAMP:20270228T220000Z
+UID:nH6tNPre7b
+DESCRIPTION:Duration: 150 mins (2h30m)\n\nStage to ScreenEmmy and Tony win
+ ner Christine Baranski makes her West End debut alongside Academy Award-no
+ minated stage and screen legend Richard E. Grant in Noël Coward’s irres
+ istible comedy.\n\nhttps://www.siff.net/programs-and-events/stage-to-scree
+ n/nt-live-hay-fever\n\nEstimated start: 14:15
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
@@ -2568,19 +2392,6 @@ LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NT Live: The Motive and the Cure
-DTSTART:20270330T013000Z
-DTEND:20270330T043000Z
-DTSTAMP:20270330T013000Z
-UID:oCyCmq9iGO
-DESCRIPTION:Duration: 165 mins (2h45m)\n\nStage to Screen The fierce and 
- funny five-star play returns to the big screen. Sam Mendes (The Lehman Tri
- logy) directs Mark Gatiss in an Olivier Award-winning performance as John 
- Gielgud.\n\nhttps://www.siff.net/programs-and-events/stage-to-screen/nt-li
- ve-motive-and-the-cue\n\nEstimated start: 18:45
-LOCATION:SIFF Film Center\, 305 Harrison Street
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NT Live: The Motive and the Cure
 DTSTART:20270328T210000Z
 DTEND:20270329T000000Z
 DTSTAMP:20270328T210000Z
@@ -2593,121 +2404,16 @@ DESCRIPTION:Duration: 165 mins (2h45m)\n\nStage to Screen The fierce and
 LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270105T233000Z
-DTEND:20270106T030000Z
-DTSTAMP:20270105T233000Z
-UID:J1HA1a3thn
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 15:45
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART:20270106T024500Z
-DTEND:20270106T061500Z
-DTSTAMP:20270106T024500Z
-UID:JJEE33cWv2
-DESCRIPTION:Duration: 195 mins (3h15m)\n\nMarie-Lou Fontaine\, director of
-  a nursing home in the Paris suburbs\, defies convention by adopting the 
- ‘Humanitude’ method despite her team’s resistance. Her encounter wit
- h Mari Morisaki\, a terminally ill Japanese playwright\, transforms her li
- fe. Together\, they turn the facility into a symbol of resistance and huma
- nity against the system’s limits.\n\nhttps://www.siff.net/cinema/in-thea
- ters/all-of-a-sudden\n\nEstimated start: 19:00
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270105T235000Z
-DTEND:20270106T023500Z
-DTSTAMP:20270105T235000Z
-UID:rDy4txlvYN
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 16:05
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART:20270106T033000Z
-DTEND:20270106T061500Z
-DTSTAMP:20270106T033000Z
-UID:SbL2Na7yoH
-DESCRIPTION:Duration: 150 mins (2h30m)\n\nDune: Part Three is set nearly t
- wo decades after Paul Atreides seized control of the Imperium. Now a ruthl
- ess Emperor\, Paul must face the consequences of his reign as old allies r
- eturn\, terrifying new threats emerge\, and betrayal lurks in every shadow
- . Haunted by visions of Imperial collapse and the reappearance of his long
- -lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the 
- heart of its unfolding mystery. As enemies close in\, Paul must confront t
- he true cost of power and the fate of those he loves the most.\n\nhttps://
- www.siff.net/cinema/in-theaters/dune-part-three\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Downtown\, 2100 4th Avenue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270106T000000Z
-DTEND:20270106T020000Z
-DTSTAMP:20270106T000000Z
-UID:WdJesOhcS7
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 16:15
-LOCATION:SIFF Cinema Uptown House 3\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART:20270106T033000Z
-DTEND:20270106T053000Z
-DTSTAMP:20270106T033000Z
-UID:5mOrxU0kBB
-DESCRIPTION:Duration: 105 mins (1h45m)\n\nIn Jesse Eisenberg’s theater-w
- orld comedy\, Julianne Moore flings herself with delicious abandon into th
- e role of a middle-aged New Jersey housewife who gets a part in a local st
- age musical despite having zero experience.\n\nhttps://www.siff.net/cinema
- /in-theaters/the-debut\n\nEstimated start: 19:45
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270106T001500Z
-DTEND:20270106T023000Z
-DTSTAMP:20270106T001500Z
-UID:ZcQ5BTafes
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 16:30
-LOCATION:SIFF Cinema Uptown House 2\, 511 Queen Anne Avenue North
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART:20270106T034500Z
-DTEND:20270106T060000Z
-DTSTAMP:20270106T034500Z
-UID:pj2JknhW2m
-DESCRIPTION:Duration: 120 mins (2h00m)\n\nIn a small rural village\, local
-  superstition becomes terrifyingly real when a ravenous creature begins to
-  stalk the countryside. While a local farmer struggles beneath the weight 
- of a werewolf curse\, a ruthless hunter begins a campaign to eradicate wol
- ves. A harrowing tale of devotion\, damnation and the devil within.\n\nhtt
- ps://www.siff.net/cinema/in-theaters/werwulf\n\nEstimated start: 20:00
-LOCATION:SIFF Cinema Uptown House 1\, 511 Queen Anne Avenue North
+SUMMARY:NT Live: The Motive and the Cure
+DTSTART:20270330T013000Z
+DTEND:20270330T043000Z
+DTSTAMP:20270330T013000Z
+UID:oCyCmq9iGO
+DESCRIPTION:Duration: 165 mins (2h45m)\n\nStage to Screen The fierce and 
+ funny five-star play returns to the big screen. Sam Mendes (The Lehman Tri
+ logy) directs Mark Gatiss in an Olivier Award-winning performance as John 
+ Gielgud.\n\nhttps://www.siff.net/programs-and-events/stage-to-screen/nt-li
+ ve-motive-and-the-cue\n\nEstimated start: 18:45
+LOCATION:SIFF Film Center\, 305 Harrison Street
 END:VEVENT
 END:VCALENDAR
